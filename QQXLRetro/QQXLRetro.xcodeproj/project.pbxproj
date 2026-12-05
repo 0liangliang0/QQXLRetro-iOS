@@ -7,105 +7,231 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AC5598C7AF5B403CACA9FD6E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0071397A2E5347EF9CA78C1B /* AppDelegate.swift */; };
-		B43AB4715A1D41D987F3471F /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */; };
-		5D8EFF919E7A498F9B62813A /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5123C9E7C40E4B85B1B1B10A /* GameScene.swift */; };
-		2C3EBD143B7C47248D15DA53 /* Hero.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5728DAFF0CB84D4F935161FE /* Hero.swift */; };
-		0D822497F8F14A4583E2B60E /* Enemy.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF293CB6B16D476D88180A5B /* Enemy.swift */; };
-		F3EEE0983A30443BA51FBEE9 /* VirtualJoystick.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */; };
-		220A0CD60BA740D3AF779B8F /* SpriteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */; };
-		B8BD06BB81884BA98C782331 /* a0_20.png in Resources */ = {isa = PBXBuildFile; fileRef = D4AE3BDA416845CCA6B67F85 /* a0_20.png */; };
-		4C20470429494B2E9D1B92BF /* a0_21.png in Resources */ = {isa = PBXBuildFile; fileRef = 5AF7D785345346188B2F2619 /* a0_21.png */; };
-		48DCCEE8CD97482090EBF125 /* a0_22.png in Resources */ = {isa = PBXBuildFile; fileRef = 10D6BC7E729C4B3081D8A8AF /* a0_22.png */; };
-		BCE1E8F28FB24C0A89293897 /* a0_23.png in Resources */ = {isa = PBXBuildFile; fileRef = 70D04A243E4C483F9ECA33AD /* a0_23.png */; };
-		45DEC7C6E73745B59FFD58F3 /* a0_24.png in Resources */ = {isa = PBXBuildFile; fileRef = 7040C5EF28ED4FA89F2C770E /* a0_24.png */; };
-		350DD9339C8F45259FE22F1E /* a0_25.png in Resources */ = {isa = PBXBuildFile; fileRef = C8BC94BEC67640DBA846CDB0 /* a0_25.png */; };
-		B5A637E864A84CABAD03FBDA /* a0_26.png in Resources */ = {isa = PBXBuildFile; fileRef = 7FC3064A9CB244D9927FD3E8 /* a0_26.png */; };
-		FEB69BBDED0D4341BD9C686C /* a0_27.png in Resources */ = {isa = PBXBuildFile; fileRef = 12AFA87DCAA54D24B35DE675 /* a0_27.png */; };
-		E0CD57FB6EEF4BD983400693 /* he0_0.png in Resources */ = {isa = PBXBuildFile; fileRef = E97371578E114DD69D410D98 /* he0_0.png */; };
-		B114DA0AEF9046478B3F2FE6 /* he0_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4597CBC19BBF446DB36C464C /* he0_1.png */; };
-		8608BE013B5D4C2385CE028E /* he0_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 3541B094488446F39BF18FED /* he0_2.png */; };
-		37B95F741EB142439B5A40AA /* he0_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 021C153F8A3548CF82D414C9 /* he0_3.png */; };
-		0C9390931C12469187A6AD8B /* he0_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 1C8F4AABAA584BC59E6AD932 /* he0_4.png */; };
-		BBF607346E5A497E9E4E74EF /* he0_5.png in Resources */ = {isa = PBXBuildFile; fileRef = C61986499B664E189052CEFA /* he0_5.png */; };
-		4067F887CF244758A672FA15 /* ht_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 0BFA0DE5FA1743BDB494162E /* ht_0.png */; };
-		77D676E0B4DD44B0B6111B84 /* ht_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 864B052C9AC5447C90D38C75 /* ht_1.png */; };
-		0B6A2B066821464589D87B4F /* ht_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C162C2BA8BA447AA456C358 /* ht_2.png */; };
-		87DBF1FB7AC5403AB2571ACA /* ht_3.png in Resources */ = {isa = PBXBuildFile; fileRef = ED2C8BFDA3354D10A1E8F257 /* ht_3.png */; };
-		7F81A86B55BC4324A1F41722 /* ht_4.png in Resources */ = {isa = PBXBuildFile; fileRef = E77454537F8A40CBADB105BE /* ht_4.png */; };
-		D338855D51D144959D5BE34E /* ht_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B6F37A88F5247B7804B1ABD /* ht_5.png */; };
-		D5C0C67B267B43358FDB2F4A /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E6E36DCE0154D19BAEE858E /* icon.png */; };
-		CABEE01EBC7C4BE18862E61E /* pt_0.png in Resources */ = {isa = PBXBuildFile; fileRef = C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */; };
-		847722A089CD458CA5E5DADE /* pt_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 364C984BF7B940449E70B258 /* pt_1.png */; };
-		BA96416275DD4B78ACDF1D5D /* pt_2.png in Resources */ = {isa = PBXBuildFile; fileRef = E039BD2DEFA64233B321F20A /* pt_2.png */; };
-		33B8157D89E8447A827A9BA7 /* pt_3.png in Resources */ = {isa = PBXBuildFile; fileRef = ACA310F95FA740CFB55F5553 /* pt_3.png */; };
-		038DAADFD14A47E98B1BB0FF /* pt_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 5444957A9CB3449CA6EE43CB /* pt_4.png */; };
-		BA2C7622846B430AB41920C8 /* pt_5.png in Resources */ = {isa = PBXBuildFile; fileRef = E64F82F2BA6E4154AD95E78A /* pt_5.png */; };
-		C4F323B193DA4CF4957CDC74 /* pt_6.png in Resources */ = {isa = PBXBuildFile; fileRef = D2BA4DC894A345F29BD250D8 /* pt_6.png */; };
-		ECB4D332CB97491CBE2801C1 /* pt_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C0651AC61064A6997F310FB /* pt_7.png */; };
-		13A5E296142441C9916D2DED /* wg_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C145DD54F23432E9403576B /* wg_0.png */; };
-		FFBFD96F7C65438E835E3685 /* wg_10.png in Resources */ = {isa = PBXBuildFile; fileRef = 31CD9259F54F4F4B948C77E6 /* wg_10.png */; };
-		578382921C2A430A85FD790A /* wg_11.png in Resources */ = {isa = PBXBuildFile; fileRef = 6431DC0ED1B34C5A975E1C37 /* wg_11.png */; };
-		4353724AA2AD48A1BE2900C0 /* wg_12.png in Resources */ = {isa = PBXBuildFile; fileRef = 1CF8EFB5CC4341439ACCFE37 /* wg_12.png */; };
-		74D2ECC364574C5E885B7763 /* wg_13.png in Resources */ = {isa = PBXBuildFile; fileRef = DFFD433C54634A8B9DC81068 /* wg_13.png */; };
-		0DC7F1BDD77F4199A318008C /* wg_14.png in Resources */ = {isa = PBXBuildFile; fileRef = 65D08F44978746E781949242 /* wg_14.png */; };
-		E09D3F3302B444E592A3DB33 /* wg_15.png in Resources */ = {isa = PBXBuildFile; fileRef = 15338ACF5E504464B215E4B0 /* wg_15.png */; };
-		A1AE1557E3FB48C08956D401 /* wg_16.png in Resources */ = {isa = PBXBuildFile; fileRef = 575D101B9A3A41FA8BF64412 /* wg_16.png */; };
-		0913AAFCE278405E82FA0A26 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 236CEDB497B7473EA493D041 /* Assets.xcassets */; };
+		C3978944CDE04B60947C90D5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEC84602397949AA8028131E /* AppDelegate.swift */; };
+		D02895FD89B14846BFBE4E39 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36084AEFF7C8454CAC90F30F /* GameViewController.swift */; };
+		2736C4A6B104458192EF4174 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C9DE4407BB541C4819DA181 /* GameScene.swift */; };
+		5F6277AAFBD74735B294E7D0 /* Hero.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FDB6312BEE44A198E3DF712 /* Hero.swift */; };
+		BEF3ACF4F8E04048B0056D32 /* Enemy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87987A4C34D3426C9FAA2894 /* Enemy.swift */; };
+		06B6A26DF784459E9C3E07D6 /* VirtualJoystick.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5193E1435CA74BE196E86ED2 /* VirtualJoystick.swift */; };
+		DCE926D412044037A93E4E49 /* SpriteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292BAAB18DD9499CA73A7C2F /* SpriteStore.swift */; };
+		EBE61564761C493094B1018D /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331BBFE34BCA4A50868989BE /* GameData.swift */; };
+		FF7A86ACDA1D46F0962DE2D6 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BE798B0200427EA99F4142 /* SoundManager.swift */; };
+		50EF7ACF95E54C77B7D4497A /* a0_20.png in Resources */ = {isa = PBXBuildFile; fileRef = 34A438FDF4024D30B6D51863 /* a0_20.png */; };
+		9A80F518FF434648BE3A626A /* a0_21.png in Resources */ = {isa = PBXBuildFile; fileRef = 5013BEA5B53941CE95EEBCB2 /* a0_21.png */; };
+		DEFAF8C10314416893D43ADB /* a0_22.png in Resources */ = {isa = PBXBuildFile; fileRef = 0DD8A81FF225488B81532CFF /* a0_22.png */; };
+		1CD28FBCA7F14B038E142167 /* a0_23.png in Resources */ = {isa = PBXBuildFile; fileRef = 9DCB426BC09449AD95658573 /* a0_23.png */; };
+		530D3A490F304794B2A89F03 /* a0_24.png in Resources */ = {isa = PBXBuildFile; fileRef = 7B09F0E2416E42B1ACFED6C2 /* a0_24.png */; };
+		D10F636F1E1E40118810A838 /* a0_25.png in Resources */ = {isa = PBXBuildFile; fileRef = 1EB7F4ABA5404A379B2EEA93 /* a0_25.png */; };
+		9DE932897336437AB37D1EDC /* a0_26.png in Resources */ = {isa = PBXBuildFile; fileRef = 282003D1DC3B4EE09781E16B /* a0_26.png */; };
+		45DB218717FD427B91504BAA /* a0_27.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F174DEB1A83424588B551E8 /* a0_27.png */; };
+		B55C06DA40264DA68528D4BB /* a0_62.png in Resources */ = {isa = PBXBuildFile; fileRef = 2A33349061D94B828AC82671 /* a0_62.png */; };
+		C6C22B20469347F1B7A8DC37 /* a0_63.png in Resources */ = {isa = PBXBuildFile; fileRef = 55A9121BD5174F579F3A30A4 /* a0_63.png */; };
+		92E1319AFF1B4598B7F69DB1 /* a0_64.png in Resources */ = {isa = PBXBuildFile; fileRef = 0F012015A6E649A8994CB3FF /* a0_64.png */; };
+		241DC9F6944942B480D3F198 /* a0_65.png in Resources */ = {isa = PBXBuildFile; fileRef = B9A52295C2934D548F245D11 /* a0_65.png */; };
+		D09BD095975849B58C546F4C /* bd_1.png in Resources */ = {isa = PBXBuildFile; fileRef = E709C8C9E6C14764B49374A0 /* bd_1.png */; };
+		0FF925EF1424472786D49570 /* hd_0.png in Resources */ = {isa = PBXBuildFile; fileRef = FA3C0E447182437C8D2B972C /* hd_0.png */; };
+		D9CAE3BFA6734FDB8692E7FC /* hd_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C32D1CC9608433C8EEE9647 /* hd_1.png */; };
+		E3E6B3EADB074C518BEFEFBA /* hd_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 7C206133EFA54622A8CE7C81 /* hd_2.png */; };
+		78A4A94D79E941C681E06F1F /* hd_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 68B2846195CB40CFB523C270 /* hd_3.png */; };
+		A2F6AC49A7BF417E81034D0F /* hd_4.png in Resources */ = {isa = PBXBuildFile; fileRef = E9455B6B4B3B40318603C242 /* hd_4.png */; };
+		A487C6C1A128405EADFD70E1 /* hd_5.png in Resources */ = {isa = PBXBuildFile; fileRef = AA24144987DD4E2091920FA8 /* hd_5.png */; };
+		B026F8F339674B85A5C95300 /* hd_6.png in Resources */ = {isa = PBXBuildFile; fileRef = FFEFAEF3A972468CB7ECE05C /* hd_6.png */; };
+		07FD0B7FDC8F4BAE9709F944 /* hd_7.png in Resources */ = {isa = PBXBuildFile; fileRef = F4FE36D4F9304E7A82B2E114 /* hd_7.png */; };
+		66392C85AEF44CFAA86817DF /* he0_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 021DF62FC31F41578FDC6B82 /* he0_0.png */; };
+		8C6884B45C2D4EE1881BE4D8 /* he0_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 2EAD87FFDDDE437B91A743FE /* he0_1.png */; };
+		7B79892C39AB4CAF93474F94 /* he0_10.png in Resources */ = {isa = PBXBuildFile; fileRef = 40E453999F37459C83C19092 /* he0_10.png */; };
+		4654C3EEE6954399AD409AA0 /* he0_11.png in Resources */ = {isa = PBXBuildFile; fileRef = 6B585C0322234648AE0A3327 /* he0_11.png */; };
+		910E9500830144D2A55A0161 /* he0_12.png in Resources */ = {isa = PBXBuildFile; fileRef = 3ED4B93D159E4DE39C7AAD11 /* he0_12.png */; };
+		A6279873EB6049ACB3CC725A /* he0_16.png in Resources */ = {isa = PBXBuildFile; fileRef = 603D3F1CA15143009DAA74C8 /* he0_16.png */; };
+		0D8993CEA596436FBB4DCA1F /* he0_18.png in Resources */ = {isa = PBXBuildFile; fileRef = 6440019001704D6B96AB77B2 /* he0_18.png */; };
+		313507E5D1354EC09D15238E /* he0_19.png in Resources */ = {isa = PBXBuildFile; fileRef = DE36FBAA919E4A33B91A3809 /* he0_19.png */; };
+		13E8D31570E34A15B2774270 /* he0_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 148A36FCB80D4FA9B33D2F5E /* he0_2.png */; };
+		B6DE500C3ACD4E7AAE7DF0AB /* he0_20.png in Resources */ = {isa = PBXBuildFile; fileRef = 96842B5F41FF4390B2B8AB90 /* he0_20.png */; };
+		F4FA18E11D5F405880BE98EF /* he0_21.png in Resources */ = {isa = PBXBuildFile; fileRef = D38EFD951AE044E7A67CE8FC /* he0_21.png */; };
+		FF693317944648F1A4454E3A /* he0_22.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B139FE7241D4322B053C2BE /* he0_22.png */; };
+		4CD0BF0A441C42FDA80DA470 /* he0_23.png in Resources */ = {isa = PBXBuildFile; fileRef = 4D9176E9568949858379476D /* he0_23.png */; };
+		3E6314815E0E427BB0225B5C /* he0_24.png in Resources */ = {isa = PBXBuildFile; fileRef = A2096504EB7D4F70B2D7BE35 /* he0_24.png */; };
+		1B066E7756B640A4B74288C9 /* he0_25.png in Resources */ = {isa = PBXBuildFile; fileRef = 08B3F7D047354677BCA8A45C /* he0_25.png */; };
+		3DF7BC6BB358460AAD2AC052 /* he0_26.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DBB7BF50D0B431D92E8A497 /* he0_26.png */; };
+		3DC2B08FEAFA456984D8569B /* he0_27.png in Resources */ = {isa = PBXBuildFile; fileRef = 8DFA60C548EF440FB140C8FB /* he0_27.png */; };
+		89CC1DB0890E49FB83A9AFCD /* he0_28.png in Resources */ = {isa = PBXBuildFile; fileRef = 5AC25C3DF1A14067B467AC2E /* he0_28.png */; };
+		6E69B44B2A854FDD9729971B /* he0_29.png in Resources */ = {isa = PBXBuildFile; fileRef = 52F6F79F34F345A4868D0E63 /* he0_29.png */; };
+		C369D5EEC22347EBB94E5A6C /* he0_3.png in Resources */ = {isa = PBXBuildFile; fileRef = D7E43A19E28E4527A78B805B /* he0_3.png */; };
+		7DD56E5D9B7B4BDEA56ACD58 /* he0_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 91F799EE625A491D8705C6BA /* he0_4.png */; };
+		61E45D260EF34B079C22D7C9 /* he0_5.png in Resources */ = {isa = PBXBuildFile; fileRef = C0688976EEC44B80BC61E2FE /* he0_5.png */; };
+		33F6C2157A2643C88169776C /* he0_6.png in Resources */ = {isa = PBXBuildFile; fileRef = AAF774DF823548DB87AF15E9 /* he0_6.png */; };
+		855394E61FBC4AD18EDCCBF9 /* he0_7.png in Resources */ = {isa = PBXBuildFile; fileRef = D8E055E24E9A427D9F8DF549 /* he0_7.png */; };
+		362814EF18F94E4296226E04 /* he0_9.png in Resources */ = {isa = PBXBuildFile; fileRef = C5F5C80AE2084977A6517B41 /* he0_9.png */; };
+		F6A61FDAB0AA47FAA0B8D4A3 /* he1_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9EDD700BFD7D4644B9441990 /* he1_1.png */; };
+		0F1A5B0C0E674781BC4F4AE5 /* he1_10.png in Resources */ = {isa = PBXBuildFile; fileRef = 7327FFB905A740F2AFA6AAB6 /* he1_10.png */; };
+		DB9681DBC98F4BE191062DAC /* he1_20.png in Resources */ = {isa = PBXBuildFile; fileRef = 07131F2B2FA64CDAB9E82CFB /* he1_20.png */; };
+		90C42A89DAA34D869839403C /* he1_24.png in Resources */ = {isa = PBXBuildFile; fileRef = 617C81B784FD4D19A8BF5D7C /* he1_24.png */; };
+		6B9C95C1F7064842AF42FE2A /* he1_25.png in Resources */ = {isa = PBXBuildFile; fileRef = 44A87846D74745D78F96754C /* he1_25.png */; };
+		D07CF33286A84DEFA1366A91 /* he1_28.png in Resources */ = {isa = PBXBuildFile; fileRef = 61C2C031059743069DAA438E /* he1_28.png */; };
+		3AAFC771F7A040629A0CC15D /* he1_29.png in Resources */ = {isa = PBXBuildFile; fileRef = D2D536EF359947639C167AC8 /* he1_29.png */; };
+		66C83E431ABA4415A92FBBFB /* he1_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 1837DDA3F3D4491C87C4D5D8 /* he1_5.png */; };
+		2089B0CADA5E4CB48CBB0E7C /* ht_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 1021D9F4F9A643D887207FB9 /* ht_0.png */; };
+		0B90B2A6E33241ECA9EE83EB /* ht_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 6A2ABBEF13DB44BDAFE94068 /* ht_1.png */; };
+		E52AFE4D1A1547A28B6BD6B2 /* ht_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 247859A7CE6F48A9A7835151 /* ht_2.png */; };
+		1C02D876F7EF472E84ED5D2B /* ht_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 8494038D10AF448F9651D654 /* ht_3.png */; };
+		1F2943DC086F4CDDAA905D41 /* ht_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 3A21A46275684F24B54F600C /* ht_4.png */; };
+		3406B62CF6F3422292CD6FE7 /* ht_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E5477DB68854F06BD12B2A0 /* ht_5.png */; };
+		06A5CF5E26C24899B4373973 /* ht_6.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B4A444A957D400E95E31F7C /* ht_6.png */; };
+		B9D08E9EB1A24D668803D255 /* ht_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 43601689340A465DB233380D /* ht_7.png */; };
+		090EC8EC81574EEF93F66DB6 /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 88CF7BCCC373422785E824E2 /* icon.png */; };
+		2488C0BC1EB6468CAA5A1893 /* pt_0.png in Resources */ = {isa = PBXBuildFile; fileRef = F16C7F7DB9BF4846B180AD42 /* pt_0.png */; };
+		813986B00E9A43728264E702 /* pt_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F8C2F11D26047588DAFA135 /* pt_1.png */; };
+		55DE8404FA5A44DB8208F4DC /* pt_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 3C17944962CD429088B8E331 /* pt_2.png */; };
+		CC1005D32FC94E30A6764431 /* pt_3.png in Resources */ = {isa = PBXBuildFile; fileRef = AECCCC9D0BDD4AF5A679A256 /* pt_3.png */; };
+		DAEBBC61502A41C68920C65E /* pt_4.png in Resources */ = {isa = PBXBuildFile; fileRef = BA525B6801DC48B7ADBD973A /* pt_4.png */; };
+		1393AE248E4942D3A94E81D0 /* pt_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 85CC997903F04D6982F836F9 /* pt_5.png */; };
+		460476024C8C4E35ABBB9027 /* pt_6.png in Resources */ = {isa = PBXBuildFile; fileRef = E4E097F903C94BAB93AF02A0 /* pt_6.png */; };
+		7C32D2B052294838863972CC /* pt_7.png in Resources */ = {isa = PBXBuildFile; fileRef = BD819DDAC4564283AC2F9BB9 /* pt_7.png */; };
+		C473DF9819FA4835872B7D11 /* wg_0.png in Resources */ = {isa = PBXBuildFile; fileRef = F77CA2B5B014443DA5CAD2E3 /* wg_0.png */; };
+		E05615D2D7CB466BA0222BA7 /* wg_10.png in Resources */ = {isa = PBXBuildFile; fileRef = CF111882F6E64D5D92F05D6E /* wg_10.png */; };
+		EE193778B645429CA9974FE2 /* wg_11.png in Resources */ = {isa = PBXBuildFile; fileRef = 5EF145AC102249CFA4D229CA /* wg_11.png */; };
+		03373CCA9D3D480D90555537 /* wg_12.png in Resources */ = {isa = PBXBuildFile; fileRef = CF4DDDC6B0A7454CB786CD08 /* wg_12.png */; };
+		5B49ED84F3C040079EBA9D59 /* wg_13.png in Resources */ = {isa = PBXBuildFile; fileRef = 038D08DBED41468796CC2834 /* wg_13.png */; };
+		A0EB07D3A94A429FB06DBDF7 /* wg_14.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B4C14A9478B46189D133C85 /* wg_14.png */; };
+		E4CBDA2CA2E846B0BEF4DC1A /* wg_15.png in Resources */ = {isa = PBXBuildFile; fileRef = 2A06CF928CA34812AA57A2DA /* wg_15.png */; };
+		A0FC7A2144794376B1B343CD /* wg_16.png in Resources */ = {isa = PBXBuildFile; fileRef = EC8928C1B9874E209F54A121 /* wg_16.png */; };
+		A306B39CC42E4554B7A6D4ED /* wg_20.png in Resources */ = {isa = PBXBuildFile; fileRef = D0A7A534720F4C0B81974F0C /* wg_20.png */; };
+		7B390D42AB5D4812937906C5 /* wg_21.png in Resources */ = {isa = PBXBuildFile; fileRef = 2CCA8A627C37435DA9C0FB9B /* wg_21.png */; };
+		3AB04B2C3A124C00B4D04689 /* wg_22.png in Resources */ = {isa = PBXBuildFile; fileRef = 08A1DA29DF2148F5B070EFF3 /* wg_22.png */; };
+		0BFAE07B45554DAAA1DD9F46 /* wg_23.png in Resources */ = {isa = PBXBuildFile; fileRef = CEBA8BA23A194D90877D0623 /* wg_23.png */; };
+		573AA8E8EBDD4B4B952B35AF /* wn_0.png in Resources */ = {isa = PBXBuildFile; fileRef = AE8C6CBECDA3430C92E20306 /* wn_0.png */; };
+		6D83D13004154513AC754FA4 /* wn_11.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A452FC93B5342A6A6FC6DBB /* wn_11.png */; };
+		365B21CA19FE4FFB85DFAEF5 /* wn_12.png in Resources */ = {isa = PBXBuildFile; fileRef = 74E8A773E38F46B6AB8C0812 /* wn_12.png */; };
+		C846F65B515645AF8C7D2ABB /* wn_15.png in Resources */ = {isa = PBXBuildFile; fileRef = CE2E2799ED9D4ABD87B70E1E /* wn_15.png */; };
+		63196D89ED0645A3BE83D915 /* wn_2.png in Resources */ = {isa = PBXBuildFile; fileRef = D8B55103AAA14293904FB8A5 /* wn_2.png */; };
+		A397E06B4D124A86AF0F1B78 /* wn_20.png in Resources */ = {isa = PBXBuildFile; fileRef = 43C31D76929B430F97E32A5C /* wn_20.png */; };
+		FA108016D3844CEFA5748FD1 /* wn_21.png in Resources */ = {isa = PBXBuildFile; fileRef = 6A5C9696847840B78D266ADE /* wn_21.png */; };
+		167F17B81DA649C5B9BCE1E5 /* wn_23.png in Resources */ = {isa = PBXBuildFile; fileRef = D7E06E74F42646289AAE29B2 /* wn_23.png */; };
+		C8820DCD87FD416D80500423 /* wn_25.png in Resources */ = {isa = PBXBuildFile; fileRef = 74FFC2F7A4D74E97BE4F35B7 /* wn_25.png */; };
+		DF5CE46B7763418B868D3F88 /* wn_30.png in Resources */ = {isa = PBXBuildFile; fileRef = D8D97C78F9CD497783C0837F /* wn_30.png */; };
+		245E3CE43D554E238C4EF938 /* wn_32.png in Resources */ = {isa = PBXBuildFile; fileRef = F1E825918EDC447485203C1A /* wn_32.png */; };
+		1C88E735610B4D779AA07728 /* wn_36.png in Resources */ = {isa = PBXBuildFile; fileRef = EE5ACCF9C31248639DF867C2 /* wn_36.png */; };
+		0B1D1E17448B4A7EBEC0A33D /* wn_38.png in Resources */ = {isa = PBXBuildFile; fileRef = C273CB0D7AC049CA8429B236 /* wn_38.png */; };
+		EDBD8CDA362F42A3B2DE7229 /* wn_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 30F869AC12AF4D2F94A3069F /* wn_7.png */; };
+		1BCA207DAACC4E66A7FCB856 /* wn_9.png in Resources */ = {isa = PBXBuildFile; fileRef = B7F4F5827523461B879805B1 /* wn_9.png */; };
+		B062D3EA067547DBB3B10647 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D0A6C50C04234902907B184D /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0071397A2E5347EF9CA78C1B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
-		5123C9E7C40E4B85B1B1B10A /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
-		5728DAFF0CB84D4F935161FE /* Hero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hero.swift; sourceTree = "<group>"; };
-		AF293CB6B16D476D88180A5B /* Enemy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enemy.swift; sourceTree = "<group>"; };
-		B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualJoystick.swift; sourceTree = "<group>"; };
-		55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteStore.swift; sourceTree = "<group>"; };
-		738E987A991F435DBE514A2B /* QQXLRetro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QQXLRetro.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EF47D9BE891845219D482B29 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D4AE3BDA416845CCA6B67F85 /* a0_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_20.png; sourceTree = "<group>"; };
-		5AF7D785345346188B2F2619 /* a0_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_21.png; sourceTree = "<group>"; };
-		10D6BC7E729C4B3081D8A8AF /* a0_22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_22.png; sourceTree = "<group>"; };
-		70D04A243E4C483F9ECA33AD /* a0_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_23.png; sourceTree = "<group>"; };
-		7040C5EF28ED4FA89F2C770E /* a0_24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_24.png; sourceTree = "<group>"; };
-		C8BC94BEC67640DBA846CDB0 /* a0_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_25.png; sourceTree = "<group>"; };
-		7FC3064A9CB244D9927FD3E8 /* a0_26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_26.png; sourceTree = "<group>"; };
-		12AFA87DCAA54D24B35DE675 /* a0_27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_27.png; sourceTree = "<group>"; };
-		E97371578E114DD69D410D98 /* he0_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_0.png; sourceTree = "<group>"; };
-		4597CBC19BBF446DB36C464C /* he0_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_1.png; sourceTree = "<group>"; };
-		3541B094488446F39BF18FED /* he0_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_2.png; sourceTree = "<group>"; };
-		021C153F8A3548CF82D414C9 /* he0_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_3.png; sourceTree = "<group>"; };
-		1C8F4AABAA584BC59E6AD932 /* he0_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_4.png; sourceTree = "<group>"; };
-		C61986499B664E189052CEFA /* he0_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_5.png; sourceTree = "<group>"; };
-		0BFA0DE5FA1743BDB494162E /* ht_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_0.png; sourceTree = "<group>"; };
-		864B052C9AC5447C90D38C75 /* ht_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_1.png; sourceTree = "<group>"; };
-		6C162C2BA8BA447AA456C358 /* ht_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_2.png; sourceTree = "<group>"; };
-		ED2C8BFDA3354D10A1E8F257 /* ht_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_3.png; sourceTree = "<group>"; };
-		E77454537F8A40CBADB105BE /* ht_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_4.png; sourceTree = "<group>"; };
-		4B6F37A88F5247B7804B1ABD /* ht_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_5.png; sourceTree = "<group>"; };
-		2E6E36DCE0154D19BAEE858E /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon.png; sourceTree = "<group>"; };
-		C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_0.png; sourceTree = "<group>"; };
-		364C984BF7B940449E70B258 /* pt_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_1.png; sourceTree = "<group>"; };
-		E039BD2DEFA64233B321F20A /* pt_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_2.png; sourceTree = "<group>"; };
-		ACA310F95FA740CFB55F5553 /* pt_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_3.png; sourceTree = "<group>"; };
-		5444957A9CB3449CA6EE43CB /* pt_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_4.png; sourceTree = "<group>"; };
-		E64F82F2BA6E4154AD95E78A /* pt_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_5.png; sourceTree = "<group>"; };
-		D2BA4DC894A345F29BD250D8 /* pt_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_6.png; sourceTree = "<group>"; };
-		9C0651AC61064A6997F310FB /* pt_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_7.png; sourceTree = "<group>"; };
-		0C145DD54F23432E9403576B /* wg_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_0.png; sourceTree = "<group>"; };
-		31CD9259F54F4F4B948C77E6 /* wg_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_10.png; sourceTree = "<group>"; };
-		6431DC0ED1B34C5A975E1C37 /* wg_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_11.png; sourceTree = "<group>"; };
-		1CF8EFB5CC4341439ACCFE37 /* wg_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_12.png; sourceTree = "<group>"; };
-		DFFD433C54634A8B9DC81068 /* wg_13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_13.png; sourceTree = "<group>"; };
-		65D08F44978746E781949242 /* wg_14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_14.png; sourceTree = "<group>"; };
-		15338ACF5E504464B215E4B0 /* wg_15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_15.png; sourceTree = "<group>"; };
-		575D101B9A3A41FA8BF64412 /* wg_16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_16.png; sourceTree = "<group>"; };
-		236CEDB497B7473EA493D041 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AEC84602397949AA8028131E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		36084AEFF7C8454CAC90F30F /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		8C9DE4407BB541C4819DA181 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		4FDB6312BEE44A198E3DF712 /* Hero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hero.swift; sourceTree = "<group>"; };
+		87987A4C34D3426C9FAA2894 /* Enemy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enemy.swift; sourceTree = "<group>"; };
+		5193E1435CA74BE196E86ED2 /* VirtualJoystick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualJoystick.swift; sourceTree = "<group>"; };
+		292BAAB18DD9499CA73A7C2F /* SpriteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteStore.swift; sourceTree = "<group>"; };
+		331BBFE34BCA4A50868989BE /* GameData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameData.swift; sourceTree = "<group>"; };
+		52BE798B0200427EA99F4142 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		AE5DB94A145741B498E37D8E /* QQXLRetro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QQXLRetro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		77E7BED4A0494823B34F4639 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		34A438FDF4024D30B6D51863 /* a0_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_20.png; sourceTree = "<group>"; };
+		5013BEA5B53941CE95EEBCB2 /* a0_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_21.png; sourceTree = "<group>"; };
+		0DD8A81FF225488B81532CFF /* a0_22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_22.png; sourceTree = "<group>"; };
+		9DCB426BC09449AD95658573 /* a0_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_23.png; sourceTree = "<group>"; };
+		7B09F0E2416E42B1ACFED6C2 /* a0_24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_24.png; sourceTree = "<group>"; };
+		1EB7F4ABA5404A379B2EEA93 /* a0_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_25.png; sourceTree = "<group>"; };
+		282003D1DC3B4EE09781E16B /* a0_26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_26.png; sourceTree = "<group>"; };
+		7F174DEB1A83424588B551E8 /* a0_27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_27.png; sourceTree = "<group>"; };
+		2A33349061D94B828AC82671 /* a0_62.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_62.png; sourceTree = "<group>"; };
+		55A9121BD5174F579F3A30A4 /* a0_63.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_63.png; sourceTree = "<group>"; };
+		0F012015A6E649A8994CB3FF /* a0_64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_64.png; sourceTree = "<group>"; };
+		B9A52295C2934D548F245D11 /* a0_65.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_65.png; sourceTree = "<group>"; };
+		E709C8C9E6C14764B49374A0 /* bd_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bd_1.png; sourceTree = "<group>"; };
+		FA3C0E447182437C8D2B972C /* hd_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_0.png; sourceTree = "<group>"; };
+		6C32D1CC9608433C8EEE9647 /* hd_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_1.png; sourceTree = "<group>"; };
+		7C206133EFA54622A8CE7C81 /* hd_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_2.png; sourceTree = "<group>"; };
+		68B2846195CB40CFB523C270 /* hd_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_3.png; sourceTree = "<group>"; };
+		E9455B6B4B3B40318603C242 /* hd_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_4.png; sourceTree = "<group>"; };
+		AA24144987DD4E2091920FA8 /* hd_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_5.png; sourceTree = "<group>"; };
+		FFEFAEF3A972468CB7ECE05C /* hd_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_6.png; sourceTree = "<group>"; };
+		F4FE36D4F9304E7A82B2E114 /* hd_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hd_7.png; sourceTree = "<group>"; };
+		021DF62FC31F41578FDC6B82 /* he0_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_0.png; sourceTree = "<group>"; };
+		2EAD87FFDDDE437B91A743FE /* he0_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_1.png; sourceTree = "<group>"; };
+		40E453999F37459C83C19092 /* he0_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_10.png; sourceTree = "<group>"; };
+		6B585C0322234648AE0A3327 /* he0_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_11.png; sourceTree = "<group>"; };
+		3ED4B93D159E4DE39C7AAD11 /* he0_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_12.png; sourceTree = "<group>"; };
+		603D3F1CA15143009DAA74C8 /* he0_16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_16.png; sourceTree = "<group>"; };
+		6440019001704D6B96AB77B2 /* he0_18.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_18.png; sourceTree = "<group>"; };
+		DE36FBAA919E4A33B91A3809 /* he0_19.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_19.png; sourceTree = "<group>"; };
+		148A36FCB80D4FA9B33D2F5E /* he0_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_2.png; sourceTree = "<group>"; };
+		96842B5F41FF4390B2B8AB90 /* he0_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_20.png; sourceTree = "<group>"; };
+		D38EFD951AE044E7A67CE8FC /* he0_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_21.png; sourceTree = "<group>"; };
+		4B139FE7241D4322B053C2BE /* he0_22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_22.png; sourceTree = "<group>"; };
+		4D9176E9568949858379476D /* he0_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_23.png; sourceTree = "<group>"; };
+		A2096504EB7D4F70B2D7BE35 /* he0_24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_24.png; sourceTree = "<group>"; };
+		08B3F7D047354677BCA8A45C /* he0_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_25.png; sourceTree = "<group>"; };
+		7DBB7BF50D0B431D92E8A497 /* he0_26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_26.png; sourceTree = "<group>"; };
+		8DFA60C548EF440FB140C8FB /* he0_27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_27.png; sourceTree = "<group>"; };
+		5AC25C3DF1A14067B467AC2E /* he0_28.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_28.png; sourceTree = "<group>"; };
+		52F6F79F34F345A4868D0E63 /* he0_29.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_29.png; sourceTree = "<group>"; };
+		D7E43A19E28E4527A78B805B /* he0_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_3.png; sourceTree = "<group>"; };
+		91F799EE625A491D8705C6BA /* he0_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_4.png; sourceTree = "<group>"; };
+		C0688976EEC44B80BC61E2FE /* he0_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_5.png; sourceTree = "<group>"; };
+		AAF774DF823548DB87AF15E9 /* he0_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_6.png; sourceTree = "<group>"; };
+		D8E055E24E9A427D9F8DF549 /* he0_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_7.png; sourceTree = "<group>"; };
+		C5F5C80AE2084977A6517B41 /* he0_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_9.png; sourceTree = "<group>"; };
+		9EDD700BFD7D4644B9441990 /* he1_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_1.png; sourceTree = "<group>"; };
+		7327FFB905A740F2AFA6AAB6 /* he1_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_10.png; sourceTree = "<group>"; };
+		07131F2B2FA64CDAB9E82CFB /* he1_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_20.png; sourceTree = "<group>"; };
+		617C81B784FD4D19A8BF5D7C /* he1_24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_24.png; sourceTree = "<group>"; };
+		44A87846D74745D78F96754C /* he1_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_25.png; sourceTree = "<group>"; };
+		61C2C031059743069DAA438E /* he1_28.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_28.png; sourceTree = "<group>"; };
+		D2D536EF359947639C167AC8 /* he1_29.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_29.png; sourceTree = "<group>"; };
+		1837DDA3F3D4491C87C4D5D8 /* he1_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he1_5.png; sourceTree = "<group>"; };
+		1021D9F4F9A643D887207FB9 /* ht_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_0.png; sourceTree = "<group>"; };
+		6A2ABBEF13DB44BDAFE94068 /* ht_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_1.png; sourceTree = "<group>"; };
+		247859A7CE6F48A9A7835151 /* ht_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_2.png; sourceTree = "<group>"; };
+		8494038D10AF448F9651D654 /* ht_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_3.png; sourceTree = "<group>"; };
+		3A21A46275684F24B54F600C /* ht_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_4.png; sourceTree = "<group>"; };
+		6E5477DB68854F06BD12B2A0 /* ht_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_5.png; sourceTree = "<group>"; };
+		2B4A444A957D400E95E31F7C /* ht_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_6.png; sourceTree = "<group>"; };
+		43601689340A465DB233380D /* ht_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_7.png; sourceTree = "<group>"; };
+		88CF7BCCC373422785E824E2 /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon.png; sourceTree = "<group>"; };
+		F16C7F7DB9BF4846B180AD42 /* pt_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_0.png; sourceTree = "<group>"; };
+		7F8C2F11D26047588DAFA135 /* pt_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_1.png; sourceTree = "<group>"; };
+		3C17944962CD429088B8E331 /* pt_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_2.png; sourceTree = "<group>"; };
+		AECCCC9D0BDD4AF5A679A256 /* pt_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_3.png; sourceTree = "<group>"; };
+		BA525B6801DC48B7ADBD973A /* pt_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_4.png; sourceTree = "<group>"; };
+		85CC997903F04D6982F836F9 /* pt_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_5.png; sourceTree = "<group>"; };
+		E4E097F903C94BAB93AF02A0 /* pt_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_6.png; sourceTree = "<group>"; };
+		BD819DDAC4564283AC2F9BB9 /* pt_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_7.png; sourceTree = "<group>"; };
+		F77CA2B5B014443DA5CAD2E3 /* wg_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_0.png; sourceTree = "<group>"; };
+		CF111882F6E64D5D92F05D6E /* wg_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_10.png; sourceTree = "<group>"; };
+		5EF145AC102249CFA4D229CA /* wg_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_11.png; sourceTree = "<group>"; };
+		CF4DDDC6B0A7454CB786CD08 /* wg_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_12.png; sourceTree = "<group>"; };
+		038D08DBED41468796CC2834 /* wg_13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_13.png; sourceTree = "<group>"; };
+		4B4C14A9478B46189D133C85 /* wg_14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_14.png; sourceTree = "<group>"; };
+		2A06CF928CA34812AA57A2DA /* wg_15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_15.png; sourceTree = "<group>"; };
+		EC8928C1B9874E209F54A121 /* wg_16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_16.png; sourceTree = "<group>"; };
+		D0A7A534720F4C0B81974F0C /* wg_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_20.png; sourceTree = "<group>"; };
+		2CCA8A627C37435DA9C0FB9B /* wg_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_21.png; sourceTree = "<group>"; };
+		08A1DA29DF2148F5B070EFF3 /* wg_22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_22.png; sourceTree = "<group>"; };
+		CEBA8BA23A194D90877D0623 /* wg_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_23.png; sourceTree = "<group>"; };
+		AE8C6CBECDA3430C92E20306 /* wn_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_0.png; sourceTree = "<group>"; };
+		8A452FC93B5342A6A6FC6DBB /* wn_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_11.png; sourceTree = "<group>"; };
+		74E8A773E38F46B6AB8C0812 /* wn_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_12.png; sourceTree = "<group>"; };
+		CE2E2799ED9D4ABD87B70E1E /* wn_15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_15.png; sourceTree = "<group>"; };
+		D8B55103AAA14293904FB8A5 /* wn_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_2.png; sourceTree = "<group>"; };
+		43C31D76929B430F97E32A5C /* wn_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_20.png; sourceTree = "<group>"; };
+		6A5C9696847840B78D266ADE /* wn_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_21.png; sourceTree = "<group>"; };
+		D7E06E74F42646289AAE29B2 /* wn_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_23.png; sourceTree = "<group>"; };
+		74FFC2F7A4D74E97BE4F35B7 /* wn_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_25.png; sourceTree = "<group>"; };
+		D8D97C78F9CD497783C0837F /* wn_30.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_30.png; sourceTree = "<group>"; };
+		F1E825918EDC447485203C1A /* wn_32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_32.png; sourceTree = "<group>"; };
+		EE5ACCF9C31248639DF867C2 /* wn_36.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_36.png; sourceTree = "<group>"; };
+		C273CB0D7AC049CA8429B236 /* wn_38.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_38.png; sourceTree = "<group>"; };
+		30F869AC12AF4D2F94A3069F /* wn_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_7.png; sourceTree = "<group>"; };
+		B7F4F5827523461B879805B1 /* wn_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wn_9.png; sourceTree = "<group>"; };
+		D0A6C50C04234902907B184D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		C5AA98D382D141F1A2A08473 /* Frameworks */ = {
+		CCD1944FE0E14BF396896B64 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,79 +241,142 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		6AF9432D66CC4EA7A3FC5428 = {
+		B5B6856407634A8390B01248 = {
 			isa = PBXGroup;
 			children = (
-				AF98D54EA35B4E5FB02B601F /* QQXLRetro */,
-				A51EBF19749245DFBF0441A4 /* Products */,
+				94C088840086421ABE877516 /* QQXLRetro */,
+				9209BF91F0D14F2D809C8155 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		A51EBF19749245DFBF0441A4 /* Products */ = {
+		9209BF91F0D14F2D809C8155 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				738E987A991F435DBE514A2B /* QQXLRetro.app */,
+				AE5DB94A145741B498E37D8E /* QQXLRetro.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AF98D54EA35B4E5FB02B601F /* QQXLRetro */ = {
+		94C088840086421ABE877516 /* QQXLRetro */ = {
 			isa = PBXGroup;
 			children = (
-				EF47D9BE891845219D482B29 /* Info.plist */,
-				0071397A2E5347EF9CA78C1B /* AppDelegate.swift */,
-				E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */,
-				5123C9E7C40E4B85B1B1B10A /* GameScene.swift */,
-				5728DAFF0CB84D4F935161FE /* Hero.swift */,
-				AF293CB6B16D476D88180A5B /* Enemy.swift */,
-				B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */,
-				55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */,
-				2413D7D2F6674F6D912CF7E0 /* Resources */,
-				236CEDB497B7473EA493D041 /* Assets.xcassets */,
+				77E7BED4A0494823B34F4639 /* Info.plist */,
+				AEC84602397949AA8028131E /* AppDelegate.swift */,
+				36084AEFF7C8454CAC90F30F /* GameViewController.swift */,
+				8C9DE4407BB541C4819DA181 /* GameScene.swift */,
+				4FDB6312BEE44A198E3DF712 /* Hero.swift */,
+				87987A4C34D3426C9FAA2894 /* Enemy.swift */,
+				5193E1435CA74BE196E86ED2 /* VirtualJoystick.swift */,
+				292BAAB18DD9499CA73A7C2F /* SpriteStore.swift */,
+				331BBFE34BCA4A50868989BE /* GameData.swift */,
+				52BE798B0200427EA99F4142 /* SoundManager.swift */,
+				CAC3A5C30F9F48D1934C5DEA /* Resources */,
+				D0A6C50C04234902907B184D /* Assets.xcassets */,
 			);
 			path = QQXLRetro;
 			sourceTree = "<group>";
 		};
-		2413D7D2F6674F6D912CF7E0 /* Resources */ = {
+		CAC3A5C30F9F48D1934C5DEA /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				D4AE3BDA416845CCA6B67F85 /* a0_20.png */,
-				5AF7D785345346188B2F2619 /* a0_21.png */,
-				10D6BC7E729C4B3081D8A8AF /* a0_22.png */,
-				70D04A243E4C483F9ECA33AD /* a0_23.png */,
-				7040C5EF28ED4FA89F2C770E /* a0_24.png */,
-				C8BC94BEC67640DBA846CDB0 /* a0_25.png */,
-				7FC3064A9CB244D9927FD3E8 /* a0_26.png */,
-				12AFA87DCAA54D24B35DE675 /* a0_27.png */,
-				E97371578E114DD69D410D98 /* he0_0.png */,
-				4597CBC19BBF446DB36C464C /* he0_1.png */,
-				3541B094488446F39BF18FED /* he0_2.png */,
-				021C153F8A3548CF82D414C9 /* he0_3.png */,
-				1C8F4AABAA584BC59E6AD932 /* he0_4.png */,
-				C61986499B664E189052CEFA /* he0_5.png */,
-				0BFA0DE5FA1743BDB494162E /* ht_0.png */,
-				864B052C9AC5447C90D38C75 /* ht_1.png */,
-				6C162C2BA8BA447AA456C358 /* ht_2.png */,
-				ED2C8BFDA3354D10A1E8F257 /* ht_3.png */,
-				E77454537F8A40CBADB105BE /* ht_4.png */,
-				4B6F37A88F5247B7804B1ABD /* ht_5.png */,
-				2E6E36DCE0154D19BAEE858E /* icon.png */,
-				C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */,
-				364C984BF7B940449E70B258 /* pt_1.png */,
-				E039BD2DEFA64233B321F20A /* pt_2.png */,
-				ACA310F95FA740CFB55F5553 /* pt_3.png */,
-				5444957A9CB3449CA6EE43CB /* pt_4.png */,
-				E64F82F2BA6E4154AD95E78A /* pt_5.png */,
-				D2BA4DC894A345F29BD250D8 /* pt_6.png */,
-				9C0651AC61064A6997F310FB /* pt_7.png */,
-				0C145DD54F23432E9403576B /* wg_0.png */,
-				31CD9259F54F4F4B948C77E6 /* wg_10.png */,
-				6431DC0ED1B34C5A975E1C37 /* wg_11.png */,
-				1CF8EFB5CC4341439ACCFE37 /* wg_12.png */,
-				DFFD433C54634A8B9DC81068 /* wg_13.png */,
-				65D08F44978746E781949242 /* wg_14.png */,
-				15338ACF5E504464B215E4B0 /* wg_15.png */,
-				575D101B9A3A41FA8BF64412 /* wg_16.png */,
+				34A438FDF4024D30B6D51863 /* a0_20.png */,
+				5013BEA5B53941CE95EEBCB2 /* a0_21.png */,
+				0DD8A81FF225488B81532CFF /* a0_22.png */,
+				9DCB426BC09449AD95658573 /* a0_23.png */,
+				7B09F0E2416E42B1ACFED6C2 /* a0_24.png */,
+				1EB7F4ABA5404A379B2EEA93 /* a0_25.png */,
+				282003D1DC3B4EE09781E16B /* a0_26.png */,
+				7F174DEB1A83424588B551E8 /* a0_27.png */,
+				2A33349061D94B828AC82671 /* a0_62.png */,
+				55A9121BD5174F579F3A30A4 /* a0_63.png */,
+				0F012015A6E649A8994CB3FF /* a0_64.png */,
+				B9A52295C2934D548F245D11 /* a0_65.png */,
+				E709C8C9E6C14764B49374A0 /* bd_1.png */,
+				FA3C0E447182437C8D2B972C /* hd_0.png */,
+				6C32D1CC9608433C8EEE9647 /* hd_1.png */,
+				7C206133EFA54622A8CE7C81 /* hd_2.png */,
+				68B2846195CB40CFB523C270 /* hd_3.png */,
+				E9455B6B4B3B40318603C242 /* hd_4.png */,
+				AA24144987DD4E2091920FA8 /* hd_5.png */,
+				FFEFAEF3A972468CB7ECE05C /* hd_6.png */,
+				F4FE36D4F9304E7A82B2E114 /* hd_7.png */,
+				021DF62FC31F41578FDC6B82 /* he0_0.png */,
+				2EAD87FFDDDE437B91A743FE /* he0_1.png */,
+				40E453999F37459C83C19092 /* he0_10.png */,
+				6B585C0322234648AE0A3327 /* he0_11.png */,
+				3ED4B93D159E4DE39C7AAD11 /* he0_12.png */,
+				603D3F1CA15143009DAA74C8 /* he0_16.png */,
+				6440019001704D6B96AB77B2 /* he0_18.png */,
+				DE36FBAA919E4A33B91A3809 /* he0_19.png */,
+				148A36FCB80D4FA9B33D2F5E /* he0_2.png */,
+				96842B5F41FF4390B2B8AB90 /* he0_20.png */,
+				D38EFD951AE044E7A67CE8FC /* he0_21.png */,
+				4B139FE7241D4322B053C2BE /* he0_22.png */,
+				4D9176E9568949858379476D /* he0_23.png */,
+				A2096504EB7D4F70B2D7BE35 /* he0_24.png */,
+				08B3F7D047354677BCA8A45C /* he0_25.png */,
+				7DBB7BF50D0B431D92E8A497 /* he0_26.png */,
+				8DFA60C548EF440FB140C8FB /* he0_27.png */,
+				5AC25C3DF1A14067B467AC2E /* he0_28.png */,
+				52F6F79F34F345A4868D0E63 /* he0_29.png */,
+				D7E43A19E28E4527A78B805B /* he0_3.png */,
+				91F799EE625A491D8705C6BA /* he0_4.png */,
+				C0688976EEC44B80BC61E2FE /* he0_5.png */,
+				AAF774DF823548DB87AF15E9 /* he0_6.png */,
+				D8E055E24E9A427D9F8DF549 /* he0_7.png */,
+				C5F5C80AE2084977A6517B41 /* he0_9.png */,
+				9EDD700BFD7D4644B9441990 /* he1_1.png */,
+				7327FFB905A740F2AFA6AAB6 /* he1_10.png */,
+				07131F2B2FA64CDAB9E82CFB /* he1_20.png */,
+				617C81B784FD4D19A8BF5D7C /* he1_24.png */,
+				44A87846D74745D78F96754C /* he1_25.png */,
+				61C2C031059743069DAA438E /* he1_28.png */,
+				D2D536EF359947639C167AC8 /* he1_29.png */,
+				1837DDA3F3D4491C87C4D5D8 /* he1_5.png */,
+				1021D9F4F9A643D887207FB9 /* ht_0.png */,
+				6A2ABBEF13DB44BDAFE94068 /* ht_1.png */,
+				247859A7CE6F48A9A7835151 /* ht_2.png */,
+				8494038D10AF448F9651D654 /* ht_3.png */,
+				3A21A46275684F24B54F600C /* ht_4.png */,
+				6E5477DB68854F06BD12B2A0 /* ht_5.png */,
+				2B4A444A957D400E95E31F7C /* ht_6.png */,
+				43601689340A465DB233380D /* ht_7.png */,
+				88CF7BCCC373422785E824E2 /* icon.png */,
+				F16C7F7DB9BF4846B180AD42 /* pt_0.png */,
+				7F8C2F11D26047588DAFA135 /* pt_1.png */,
+				3C17944962CD429088B8E331 /* pt_2.png */,
+				AECCCC9D0BDD4AF5A679A256 /* pt_3.png */,
+				BA525B6801DC48B7ADBD973A /* pt_4.png */,
+				85CC997903F04D6982F836F9 /* pt_5.png */,
+				E4E097F903C94BAB93AF02A0 /* pt_6.png */,
+				BD819DDAC4564283AC2F9BB9 /* pt_7.png */,
+				F77CA2B5B014443DA5CAD2E3 /* wg_0.png */,
+				CF111882F6E64D5D92F05D6E /* wg_10.png */,
+				5EF145AC102249CFA4D229CA /* wg_11.png */,
+				CF4DDDC6B0A7454CB786CD08 /* wg_12.png */,
+				038D08DBED41468796CC2834 /* wg_13.png */,
+				4B4C14A9478B46189D133C85 /* wg_14.png */,
+				2A06CF928CA34812AA57A2DA /* wg_15.png */,
+				EC8928C1B9874E209F54A121 /* wg_16.png */,
+				D0A7A534720F4C0B81974F0C /* wg_20.png */,
+				2CCA8A627C37435DA9C0FB9B /* wg_21.png */,
+				08A1DA29DF2148F5B070EFF3 /* wg_22.png */,
+				CEBA8BA23A194D90877D0623 /* wg_23.png */,
+				AE8C6CBECDA3430C92E20306 /* wn_0.png */,
+				8A452FC93B5342A6A6FC6DBB /* wn_11.png */,
+				74E8A773E38F46B6AB8C0812 /* wn_12.png */,
+				CE2E2799ED9D4ABD87B70E1E /* wn_15.png */,
+				D8B55103AAA14293904FB8A5 /* wn_2.png */,
+				43C31D76929B430F97E32A5C /* wn_20.png */,
+				6A5C9696847840B78D266ADE /* wn_21.png */,
+				D7E06E74F42646289AAE29B2 /* wn_23.png */,
+				74FFC2F7A4D74E97BE4F35B7 /* wn_25.png */,
+				D8D97C78F9CD497783C0837F /* wn_30.png */,
+				F1E825918EDC447485203C1A /* wn_32.png */,
+				EE5ACCF9C31248639DF867C2 /* wn_36.png */,
+				C273CB0D7AC049CA8429B236 /* wn_38.png */,
+				30F869AC12AF4D2F94A3069F /* wn_7.png */,
+				B7F4F5827523461B879805B1 /* wn_9.png */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -195,13 +384,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9361BC70D76645FAA5A7C9A6 /* QQXLRetro */ = {
+		EEF4164D031E4989B0FF2279 /* QQXLRetro */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F0EF977615D64EC79103C91F /* Build configuration list for PBXNativeTarget "QQXLRetro" */;
+			buildConfigurationList = 653B5A73383C4905B859B86C /* Build configuration list for PBXNativeTarget "QQXLRetro" */;
 			buildPhases = (
-				E77B1F50530E4335AE226F9F /* Sources */,
-				C5AA98D382D141F1A2A08473 /* Frameworks */,
-				EE85EC7CB475458185BFC712 /* Resources */,
+				351A4DD478B14199B1BA97E2 /* Sources */,
+				CCD1944FE0E14BF396896B64 /* Frameworks */,
+				5CDA8A373DCF407788D0F9C7 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -209,24 +398,24 @@
 			);
 			name = QQXLRetro;
 			productName = QQXLRetro;
-			productReference = 738E987A991F435DBE514A2B /* QQXLRetro.app */;
+			productReference = AE5DB94A145741B498E37D8E /* QQXLRetro.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		303A71774ECE490F85694077 /* Project object */ = {
+		D2096E68C7444E59BD5BCA27 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					9361BC70D76645FAA5A7C9A6 = {
+					EEF4164D031E4989B0FF2279 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 1CEDEE66946F4ECE9F1E616D /* Build configuration list for PBXProject "QQXLRetro" */;
+			buildConfigurationList = 2A884B438BA24BA5BEB51C3D /* Build configuration list for PBXProject "QQXLRetro" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -234,83 +423,146 @@
 				en,
 				Base,
 			);
-			mainGroup = 6AF9432D66CC4EA7A3FC5428;
-			productRefGroup = A51EBF19749245DFBF0441A4 /* Products */;
+			mainGroup = B5B6856407634A8390B01248;
+			productRefGroup = 9209BF91F0D14F2D809C8155 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9361BC70D76645FAA5A7C9A6 /* QQXLRetro */,
+				EEF4164D031E4989B0FF2279 /* QQXLRetro */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		EE85EC7CB475458185BFC712 /* Resources */ = {
+		5CDA8A373DCF407788D0F9C7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B8BD06BB81884BA98C782331 /* a0_20.png in Resources */,
-				4C20470429494B2E9D1B92BF /* a0_21.png in Resources */,
-				48DCCEE8CD97482090EBF125 /* a0_22.png in Resources */,
-				BCE1E8F28FB24C0A89293897 /* a0_23.png in Resources */,
-				45DEC7C6E73745B59FFD58F3 /* a0_24.png in Resources */,
-				350DD9339C8F45259FE22F1E /* a0_25.png in Resources */,
-				B5A637E864A84CABAD03FBDA /* a0_26.png in Resources */,
-				FEB69BBDED0D4341BD9C686C /* a0_27.png in Resources */,
-				E0CD57FB6EEF4BD983400693 /* he0_0.png in Resources */,
-				B114DA0AEF9046478B3F2FE6 /* he0_1.png in Resources */,
-				8608BE013B5D4C2385CE028E /* he0_2.png in Resources */,
-				37B95F741EB142439B5A40AA /* he0_3.png in Resources */,
-				0C9390931C12469187A6AD8B /* he0_4.png in Resources */,
-				BBF607346E5A497E9E4E74EF /* he0_5.png in Resources */,
-				4067F887CF244758A672FA15 /* ht_0.png in Resources */,
-				77D676E0B4DD44B0B6111B84 /* ht_1.png in Resources */,
-				0B6A2B066821464589D87B4F /* ht_2.png in Resources */,
-				87DBF1FB7AC5403AB2571ACA /* ht_3.png in Resources */,
-				7F81A86B55BC4324A1F41722 /* ht_4.png in Resources */,
-				D338855D51D144959D5BE34E /* ht_5.png in Resources */,
-				D5C0C67B267B43358FDB2F4A /* icon.png in Resources */,
-				CABEE01EBC7C4BE18862E61E /* pt_0.png in Resources */,
-				847722A089CD458CA5E5DADE /* pt_1.png in Resources */,
-				BA96416275DD4B78ACDF1D5D /* pt_2.png in Resources */,
-				33B8157D89E8447A827A9BA7 /* pt_3.png in Resources */,
-				038DAADFD14A47E98B1BB0FF /* pt_4.png in Resources */,
-				BA2C7622846B430AB41920C8 /* pt_5.png in Resources */,
-				C4F323B193DA4CF4957CDC74 /* pt_6.png in Resources */,
-				ECB4D332CB97491CBE2801C1 /* pt_7.png in Resources */,
-				13A5E296142441C9916D2DED /* wg_0.png in Resources */,
-				FFBFD96F7C65438E835E3685 /* wg_10.png in Resources */,
-				578382921C2A430A85FD790A /* wg_11.png in Resources */,
-				4353724AA2AD48A1BE2900C0 /* wg_12.png in Resources */,
-				74D2ECC364574C5E885B7763 /* wg_13.png in Resources */,
-				0DC7F1BDD77F4199A318008C /* wg_14.png in Resources */,
-				E09D3F3302B444E592A3DB33 /* wg_15.png in Resources */,
-				A1AE1557E3FB48C08956D401 /* wg_16.png in Resources */,
-				0913AAFCE278405E82FA0A26 /* Assets.xcassets in Resources */,
+				50EF7ACF95E54C77B7D4497A /* a0_20.png in Resources */,
+				9A80F518FF434648BE3A626A /* a0_21.png in Resources */,
+				DEFAF8C10314416893D43ADB /* a0_22.png in Resources */,
+				1CD28FBCA7F14B038E142167 /* a0_23.png in Resources */,
+				530D3A490F304794B2A89F03 /* a0_24.png in Resources */,
+				D10F636F1E1E40118810A838 /* a0_25.png in Resources */,
+				9DE932897336437AB37D1EDC /* a0_26.png in Resources */,
+				45DB218717FD427B91504BAA /* a0_27.png in Resources */,
+				B55C06DA40264DA68528D4BB /* a0_62.png in Resources */,
+				C6C22B20469347F1B7A8DC37 /* a0_63.png in Resources */,
+				92E1319AFF1B4598B7F69DB1 /* a0_64.png in Resources */,
+				241DC9F6944942B480D3F198 /* a0_65.png in Resources */,
+				D09BD095975849B58C546F4C /* bd_1.png in Resources */,
+				0FF925EF1424472786D49570 /* hd_0.png in Resources */,
+				D9CAE3BFA6734FDB8692E7FC /* hd_1.png in Resources */,
+				E3E6B3EADB074C518BEFEFBA /* hd_2.png in Resources */,
+				78A4A94D79E941C681E06F1F /* hd_3.png in Resources */,
+				A2F6AC49A7BF417E81034D0F /* hd_4.png in Resources */,
+				A487C6C1A128405EADFD70E1 /* hd_5.png in Resources */,
+				B026F8F339674B85A5C95300 /* hd_6.png in Resources */,
+				07FD0B7FDC8F4BAE9709F944 /* hd_7.png in Resources */,
+				66392C85AEF44CFAA86817DF /* he0_0.png in Resources */,
+				8C6884B45C2D4EE1881BE4D8 /* he0_1.png in Resources */,
+				7B79892C39AB4CAF93474F94 /* he0_10.png in Resources */,
+				4654C3EEE6954399AD409AA0 /* he0_11.png in Resources */,
+				910E9500830144D2A55A0161 /* he0_12.png in Resources */,
+				A6279873EB6049ACB3CC725A /* he0_16.png in Resources */,
+				0D8993CEA596436FBB4DCA1F /* he0_18.png in Resources */,
+				313507E5D1354EC09D15238E /* he0_19.png in Resources */,
+				13E8D31570E34A15B2774270 /* he0_2.png in Resources */,
+				B6DE500C3ACD4E7AAE7DF0AB /* he0_20.png in Resources */,
+				F4FA18E11D5F405880BE98EF /* he0_21.png in Resources */,
+				FF693317944648F1A4454E3A /* he0_22.png in Resources */,
+				4CD0BF0A441C42FDA80DA470 /* he0_23.png in Resources */,
+				3E6314815E0E427BB0225B5C /* he0_24.png in Resources */,
+				1B066E7756B640A4B74288C9 /* he0_25.png in Resources */,
+				3DF7BC6BB358460AAD2AC052 /* he0_26.png in Resources */,
+				3DC2B08FEAFA456984D8569B /* he0_27.png in Resources */,
+				89CC1DB0890E49FB83A9AFCD /* he0_28.png in Resources */,
+				6E69B44B2A854FDD9729971B /* he0_29.png in Resources */,
+				C369D5EEC22347EBB94E5A6C /* he0_3.png in Resources */,
+				7DD56E5D9B7B4BDEA56ACD58 /* he0_4.png in Resources */,
+				61E45D260EF34B079C22D7C9 /* he0_5.png in Resources */,
+				33F6C2157A2643C88169776C /* he0_6.png in Resources */,
+				855394E61FBC4AD18EDCCBF9 /* he0_7.png in Resources */,
+				362814EF18F94E4296226E04 /* he0_9.png in Resources */,
+				F6A61FDAB0AA47FAA0B8D4A3 /* he1_1.png in Resources */,
+				0F1A5B0C0E674781BC4F4AE5 /* he1_10.png in Resources */,
+				DB9681DBC98F4BE191062DAC /* he1_20.png in Resources */,
+				90C42A89DAA34D869839403C /* he1_24.png in Resources */,
+				6B9C95C1F7064842AF42FE2A /* he1_25.png in Resources */,
+				D07CF33286A84DEFA1366A91 /* he1_28.png in Resources */,
+				3AAFC771F7A040629A0CC15D /* he1_29.png in Resources */,
+				66C83E431ABA4415A92FBBFB /* he1_5.png in Resources */,
+				2089B0CADA5E4CB48CBB0E7C /* ht_0.png in Resources */,
+				0B90B2A6E33241ECA9EE83EB /* ht_1.png in Resources */,
+				E52AFE4D1A1547A28B6BD6B2 /* ht_2.png in Resources */,
+				1C02D876F7EF472E84ED5D2B /* ht_3.png in Resources */,
+				1F2943DC086F4CDDAA905D41 /* ht_4.png in Resources */,
+				3406B62CF6F3422292CD6FE7 /* ht_5.png in Resources */,
+				06A5CF5E26C24899B4373973 /* ht_6.png in Resources */,
+				B9D08E9EB1A24D668803D255 /* ht_7.png in Resources */,
+				090EC8EC81574EEF93F66DB6 /* icon.png in Resources */,
+				2488C0BC1EB6468CAA5A1893 /* pt_0.png in Resources */,
+				813986B00E9A43728264E702 /* pt_1.png in Resources */,
+				55DE8404FA5A44DB8208F4DC /* pt_2.png in Resources */,
+				CC1005D32FC94E30A6764431 /* pt_3.png in Resources */,
+				DAEBBC61502A41C68920C65E /* pt_4.png in Resources */,
+				1393AE248E4942D3A94E81D0 /* pt_5.png in Resources */,
+				460476024C8C4E35ABBB9027 /* pt_6.png in Resources */,
+				7C32D2B052294838863972CC /* pt_7.png in Resources */,
+				C473DF9819FA4835872B7D11 /* wg_0.png in Resources */,
+				E05615D2D7CB466BA0222BA7 /* wg_10.png in Resources */,
+				EE193778B645429CA9974FE2 /* wg_11.png in Resources */,
+				03373CCA9D3D480D90555537 /* wg_12.png in Resources */,
+				5B49ED84F3C040079EBA9D59 /* wg_13.png in Resources */,
+				A0EB07D3A94A429FB06DBDF7 /* wg_14.png in Resources */,
+				E4CBDA2CA2E846B0BEF4DC1A /* wg_15.png in Resources */,
+				A0FC7A2144794376B1B343CD /* wg_16.png in Resources */,
+				A306B39CC42E4554B7A6D4ED /* wg_20.png in Resources */,
+				7B390D42AB5D4812937906C5 /* wg_21.png in Resources */,
+				3AB04B2C3A124C00B4D04689 /* wg_22.png in Resources */,
+				0BFAE07B45554DAAA1DD9F46 /* wg_23.png in Resources */,
+				573AA8E8EBDD4B4B952B35AF /* wn_0.png in Resources */,
+				6D83D13004154513AC754FA4 /* wn_11.png in Resources */,
+				365B21CA19FE4FFB85DFAEF5 /* wn_12.png in Resources */,
+				C846F65B515645AF8C7D2ABB /* wn_15.png in Resources */,
+				63196D89ED0645A3BE83D915 /* wn_2.png in Resources */,
+				A397E06B4D124A86AF0F1B78 /* wn_20.png in Resources */,
+				FA108016D3844CEFA5748FD1 /* wn_21.png in Resources */,
+				167F17B81DA649C5B9BCE1E5 /* wn_23.png in Resources */,
+				C8820DCD87FD416D80500423 /* wn_25.png in Resources */,
+				DF5CE46B7763418B868D3F88 /* wn_30.png in Resources */,
+				245E3CE43D554E238C4EF938 /* wn_32.png in Resources */,
+				1C88E735610B4D779AA07728 /* wn_36.png in Resources */,
+				0B1D1E17448B4A7EBEC0A33D /* wn_38.png in Resources */,
+				EDBD8CDA362F42A3B2DE7229 /* wn_7.png in Resources */,
+				1BCA207DAACC4E66A7FCB856 /* wn_9.png in Resources */,
+				B062D3EA067547DBB3B10647 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		E77B1F50530E4335AE226F9F /* Sources */ = {
+		351A4DD478B14199B1BA97E2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AC5598C7AF5B403CACA9FD6E /* AppDelegate.swift in Sources */,
-				B43AB4715A1D41D987F3471F /* GameViewController.swift in Sources */,
-				5D8EFF919E7A498F9B62813A /* GameScene.swift in Sources */,
-				2C3EBD143B7C47248D15DA53 /* Hero.swift in Sources */,
-				0D822497F8F14A4583E2B60E /* Enemy.swift in Sources */,
-				F3EEE0983A30443BA51FBEE9 /* VirtualJoystick.swift in Sources */,
-				220A0CD60BA740D3AF779B8F /* SpriteStore.swift in Sources */,
+				C3978944CDE04B60947C90D5 /* AppDelegate.swift in Sources */,
+				D02895FD89B14846BFBE4E39 /* GameViewController.swift in Sources */,
+				2736C4A6B104458192EF4174 /* GameScene.swift in Sources */,
+				5F6277AAFBD74735B294E7D0 /* Hero.swift in Sources */,
+				BEF3ACF4F8E04048B0056D32 /* Enemy.swift in Sources */,
+				06B6A26DF784459E9C3E07D6 /* VirtualJoystick.swift in Sources */,
+				DCE926D412044037A93E4E49 /* SpriteStore.swift in Sources */,
+				EBE61564761C493094B1018D /* GameData.swift in Sources */,
+				FF7A86ACDA1D46F0962DE2D6 /* SoundManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		33C361311C5740E6A8BB6EA9 /* Debug */ = {
+		41C45BCCF0124AE89535F099 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -328,7 +580,7 @@
 			};
 			name = Debug;
 		};
-		448DDEA57C2D493EA69E0478 /* Release */ = {
+		672A376BAA6F427F8A4BF4B3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -345,7 +597,7 @@
 			};
 			name = Release;
 		};
-		533D641B3A9E40FE8FCF2795 /* Debug */ = {
+		B113BA64ADC34E848210033B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -360,7 +612,7 @@
 			};
 			name = Debug;
 		};
-		25FCED50FFEF4F189E9FB815 /* Release */ = {
+		316D0779860442B4BDCD1AD4 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -379,25 +631,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1CEDEE66946F4ECE9F1E616D /* Build configuration list for PBXProject "QQXLRetro" */ = {
+		2A884B438BA24BA5BEB51C3D /* Build configuration list for PBXProject "QQXLRetro" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				33C361311C5740E6A8BB6EA9 /* Debug */,
-				448DDEA57C2D493EA69E0478 /* Release */,
+				41C45BCCF0124AE89535F099 /* Debug */,
+				672A376BAA6F427F8A4BF4B3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F0EF977615D64EC79103C91F /* Build configuration list for PBXNativeTarget "QQXLRetro" */ = {
+		653B5A73383C4905B859B86C /* Build configuration list for PBXNativeTarget "QQXLRetro" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				533D641B3A9E40FE8FCF2795 /* Debug */,
-				25FCED50FFEF4F189E9FB815 /* Release */,
+				B113BA64ADC34E848210033B /* Debug */,
+				316D0779860442B4BDCD1AD4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 303A71774ECE490F85694077 /* Project object */;
+	rootObject = D2096E68C7444E59BD5BCA27 /* Project object */;
 }

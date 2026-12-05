@@ -1,28 +1,69 @@
 import SpriteKit
 
-/// 敌人 —— 用 ht 系列怪物精灵，简单追逐 AI
+/// 敌人类型
+enum EnemyTier {
+    case normal, elite, boss
+
+    var hpMultiplier: Int {
+        switch self { case .normal: return 1; case .elite: return 2; case .boss: return 6 }
+    }
+    var speed: CGFloat {
+        switch self { case .normal: return 65; case .elite: return 85; case .boss: return 45 }
+    }
+    var damage: Int {
+        switch self { case .normal: return 6; case .elite: return 11; case .boss: return 20 }
+    }
+    var exp: Int {
+        switch self { case .normal: return 20; case .elite: return 50; case .boss: return 200 }
+    }
+    var scale: CGFloat {
+        switch self { case .normal: return 1.0; case .elite: return 1.3; case .boss: return 2.0 }
+    }
+    var name: String {
+        switch self { case .normal: return "妖怪"; case .elite: return "精英"; case .boss: return "BOSS" }
+    }
+}
+
+/// 敌人 —— 追逐 AI + 三档难度
 final class Enemy: SKSpriteNode {
 
-    var hp: Int = 40
+    let tier: EnemyTier
+    var hp: Int
+    let maxHp: Int
     private var frames: [SKTexture] = []
     private var speed: CGFloat
 
-    init(position: CGPoint, speed: CGFloat = 70) {
-        let frames = SpriteStore.shared.enemyFrames()
-        let first = frames.first ?? SKTexture(imageNamed: "ht_0")
-        super.init(texture: first, color: .clear, size: CGSize(width: 70, height: 80))
-        self.frames = frames
-        self.speed = speed
+    init(tier: EnemyTier, position: CGPoint, level: Int) {
+        self.tier = tier
+        let baseHP = 30 + level * 8
+        self.maxHp = baseHP * tier.hpMultiplier
+        self.hp = maxHp
+        self.speed = tier.speed
+
+        let all = SpriteStore.shared.monsterFrames()
+        let boss = SpriteStore.shared.bossFrames()
+        let chosen = tier == .boss ? boss : all.randomElement() ?? all[0]
+        let first = chosen.first ?? SKTexture(imageNamed: "he0_0")
+
+        super.init(texture: first, color: .clear, size: CGSize(width: 80, height: 80))
+        self.frames = chosen
         self.position = position
         zPosition = 15
+        setScale(tier.scale)
 
-        let anim = SKAction.animate(with: frames, timePerFrame: 0.15)
+        let anim = SKAction.animate(with: chosen, timePerFrame: 0.18)
         run(.repeatForever(anim), withKey: "walk")
+
+        // 血条
+        let barBg = SKShapeNode(rectOf: CGSize(width: 60, height: 6), cornerRadius: 3)
+        barBg.fillColor = .black
+        barBg.strokeColor = .clear
+        barBg.position = CGPoint(x: 0, y: 50)
+        addChild(barBg)
     }
 
     required init?(coder aDecoder: NSCoder) { fatalError("init(coder:) has not been implemented") }
 
-    /// 朝主角移动
     func chase(_ hero: Hero, dt: TimeInterval) {
         let dx = hero.position.x - position.x
         let dy = hero.position.y - position.y
@@ -32,8 +73,9 @@ final class Enemy: SKSpriteNode {
         position.y += (dy / dist) * speed * CGFloat(dt)
     }
 
-    func hit() -> Bool {
-        hp -= 10
+    /// 受击，返回是否死亡
+    func hit(damage: Int) -> Bool {
+        hp -= damage
         let flash = SKAction.sequence([
             .colorize(with: .white, colorBlendFactor: 0.9, duration: 0.06),
             .colorize(withColorBlendFactor: 0.0, duration: 0.06)
