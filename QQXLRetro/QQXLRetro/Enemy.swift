@@ -32,6 +32,7 @@ final class Enemy: SKSpriteNode {
     let maxHp: Int
     private var frames: [SKTexture] = []
     private var speed: CGFloat
+    private var hpBarFill: SKShapeNode?
 
     init(tier: EnemyTier, position: CGPoint, level: Int) {
         self.tier = tier
@@ -60,6 +61,13 @@ final class Enemy: SKSpriteNode {
         barBg.strokeColor = .clear
         barBg.position = CGPoint(x: 0, y: 50)
         addChild(barBg)
+
+        let fill = SKShapeNode(rectOf: CGSize(width: 56, height: 4), cornerRadius: 2)
+        fill.fillColor = tier == .boss ? .orange : .green
+        fill.strokeColor = .clear
+        fill.position = CGPoint(x: 0, y: 50)
+        addChild(fill)
+        hpBarFill = fill
     }
 
     required init?(coder aDecoder: NSCoder) { fatalError("init(coder:) has not been implemented") }
@@ -81,6 +89,9 @@ final class Enemy: SKSpriteNode {
             .colorize(withColorBlendFactor: 0.0, duration: 0.06)
         ])
         run(flash)
+        let ratio = max(0, CGFloat(hp) / CGFloat(maxHp))
+        hpBarFill?.xScale = ratio
+        hpBarFill?.position.x = -56 * (1 - ratio) / 2
         return hp <= 0
     }
 }

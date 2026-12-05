@@ -54,4 +54,14 @@ final class SoundManager {
     }
     func playHurt() { tone(freq: 120, duration: 0.2, volume: 0.3, type: "square") }
     func playClick() { tone(freq: 440, duration: 0.08, volume: 0.15) }
+    func playCoin() {
+        tone(freq: 1046, duration: 0.1, volume: 0.2)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) { self.tone(freq: 1318, duration: 0.18, volume: 0.2) }
+    }
+    func playQuest() {
+        tone(freq: 659, duration: 0.12, volume: 0.22)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.12) { self.tone(freq: 880, duration: 0.12, volume: 0.22) }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.24) { self.tone(freq: 1174, duration: 0.25, volume: 0.22) }
+    }
+    func playPet() { tone(freq: 784, duration: 0.18, volume: 0.2, type: "square") }
 }
