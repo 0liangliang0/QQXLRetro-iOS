@@ -1,0 +1,403 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AC5598C7AF5B403CACA9FD6E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0071397A2E5347EF9CA78C1B /* AppDelegate.swift */; };
+		B43AB4715A1D41D987F3471F /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */; };
+		5D8EFF919E7A498F9B62813A /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5123C9E7C40E4B85B1B1B10A /* GameScene.swift */; };
+		2C3EBD143B7C47248D15DA53 /* Hero.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5728DAFF0CB84D4F935161FE /* Hero.swift */; };
+		0D822497F8F14A4583E2B60E /* Enemy.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF293CB6B16D476D88180A5B /* Enemy.swift */; };
+		F3EEE0983A30443BA51FBEE9 /* VirtualJoystick.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */; };
+		220A0CD60BA740D3AF779B8F /* SpriteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */; };
+		B8BD06BB81884BA98C782331 /* a0_20.png in Resources */ = {isa = PBXBuildFile; fileRef = D4AE3BDA416845CCA6B67F85 /* a0_20.png */; };
+		4C20470429494B2E9D1B92BF /* a0_21.png in Resources */ = {isa = PBXBuildFile; fileRef = 5AF7D785345346188B2F2619 /* a0_21.png */; };
+		48DCCEE8CD97482090EBF125 /* a0_22.png in Resources */ = {isa = PBXBuildFile; fileRef = 10D6BC7E729C4B3081D8A8AF /* a0_22.png */; };
+		BCE1E8F28FB24C0A89293897 /* a0_23.png in Resources */ = {isa = PBXBuildFile; fileRef = 70D04A243E4C483F9ECA33AD /* a0_23.png */; };
+		45DEC7C6E73745B59FFD58F3 /* a0_24.png in Resources */ = {isa = PBXBuildFile; fileRef = 7040C5EF28ED4FA89F2C770E /* a0_24.png */; };
+		350DD9339C8F45259FE22F1E /* a0_25.png in Resources */ = {isa = PBXBuildFile; fileRef = C8BC94BEC67640DBA846CDB0 /* a0_25.png */; };
+		B5A637E864A84CABAD03FBDA /* a0_26.png in Resources */ = {isa = PBXBuildFile; fileRef = 7FC3064A9CB244D9927FD3E8 /* a0_26.png */; };
+		FEB69BBDED0D4341BD9C686C /* a0_27.png in Resources */ = {isa = PBXBuildFile; fileRef = 12AFA87DCAA54D24B35DE675 /* a0_27.png */; };
+		E0CD57FB6EEF4BD983400693 /* he0_0.png in Resources */ = {isa = PBXBuildFile; fileRef = E97371578E114DD69D410D98 /* he0_0.png */; };
+		B114DA0AEF9046478B3F2FE6 /* he0_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 4597CBC19BBF446DB36C464C /* he0_1.png */; };
+		8608BE013B5D4C2385CE028E /* he0_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 3541B094488446F39BF18FED /* he0_2.png */; };
+		37B95F741EB142439B5A40AA /* he0_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 021C153F8A3548CF82D414C9 /* he0_3.png */; };
+		0C9390931C12469187A6AD8B /* he0_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 1C8F4AABAA584BC59E6AD932 /* he0_4.png */; };
+		BBF607346E5A497E9E4E74EF /* he0_5.png in Resources */ = {isa = PBXBuildFile; fileRef = C61986499B664E189052CEFA /* he0_5.png */; };
+		4067F887CF244758A672FA15 /* ht_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 0BFA0DE5FA1743BDB494162E /* ht_0.png */; };
+		77D676E0B4DD44B0B6111B84 /* ht_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 864B052C9AC5447C90D38C75 /* ht_1.png */; };
+		0B6A2B066821464589D87B4F /* ht_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C162C2BA8BA447AA456C358 /* ht_2.png */; };
+		87DBF1FB7AC5403AB2571ACA /* ht_3.png in Resources */ = {isa = PBXBuildFile; fileRef = ED2C8BFDA3354D10A1E8F257 /* ht_3.png */; };
+		7F81A86B55BC4324A1F41722 /* ht_4.png in Resources */ = {isa = PBXBuildFile; fileRef = E77454537F8A40CBADB105BE /* ht_4.png */; };
+		D338855D51D144959D5BE34E /* ht_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B6F37A88F5247B7804B1ABD /* ht_5.png */; };
+		D5C0C67B267B43358FDB2F4A /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E6E36DCE0154D19BAEE858E /* icon.png */; };
+		CABEE01EBC7C4BE18862E61E /* pt_0.png in Resources */ = {isa = PBXBuildFile; fileRef = C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */; };
+		847722A089CD458CA5E5DADE /* pt_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 364C984BF7B940449E70B258 /* pt_1.png */; };
+		BA96416275DD4B78ACDF1D5D /* pt_2.png in Resources */ = {isa = PBXBuildFile; fileRef = E039BD2DEFA64233B321F20A /* pt_2.png */; };
+		33B8157D89E8447A827A9BA7 /* pt_3.png in Resources */ = {isa = PBXBuildFile; fileRef = ACA310F95FA740CFB55F5553 /* pt_3.png */; };
+		038DAADFD14A47E98B1BB0FF /* pt_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 5444957A9CB3449CA6EE43CB /* pt_4.png */; };
+		BA2C7622846B430AB41920C8 /* pt_5.png in Resources */ = {isa = PBXBuildFile; fileRef = E64F82F2BA6E4154AD95E78A /* pt_5.png */; };
+		C4F323B193DA4CF4957CDC74 /* pt_6.png in Resources */ = {isa = PBXBuildFile; fileRef = D2BA4DC894A345F29BD250D8 /* pt_6.png */; };
+		ECB4D332CB97491CBE2801C1 /* pt_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C0651AC61064A6997F310FB /* pt_7.png */; };
+		13A5E296142441C9916D2DED /* wg_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C145DD54F23432E9403576B /* wg_0.png */; };
+		FFBFD96F7C65438E835E3685 /* wg_10.png in Resources */ = {isa = PBXBuildFile; fileRef = 31CD9259F54F4F4B948C77E6 /* wg_10.png */; };
+		578382921C2A430A85FD790A /* wg_11.png in Resources */ = {isa = PBXBuildFile; fileRef = 6431DC0ED1B34C5A975E1C37 /* wg_11.png */; };
+		4353724AA2AD48A1BE2900C0 /* wg_12.png in Resources */ = {isa = PBXBuildFile; fileRef = 1CF8EFB5CC4341439ACCFE37 /* wg_12.png */; };
+		74D2ECC364574C5E885B7763 /* wg_13.png in Resources */ = {isa = PBXBuildFile; fileRef = DFFD433C54634A8B9DC81068 /* wg_13.png */; };
+		0DC7F1BDD77F4199A318008C /* wg_14.png in Resources */ = {isa = PBXBuildFile; fileRef = 65D08F44978746E781949242 /* wg_14.png */; };
+		E09D3F3302B444E592A3DB33 /* wg_15.png in Resources */ = {isa = PBXBuildFile; fileRef = 15338ACF5E504464B215E4B0 /* wg_15.png */; };
+		A1AE1557E3FB48C08956D401 /* wg_16.png in Resources */ = {isa = PBXBuildFile; fileRef = 575D101B9A3A41FA8BF64412 /* wg_16.png */; };
+		0913AAFCE278405E82FA0A26 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 236CEDB497B7473EA493D041 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0071397A2E5347EF9CA78C1B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		5123C9E7C40E4B85B1B1B10A /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		5728DAFF0CB84D4F935161FE /* Hero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hero.swift; sourceTree = "<group>"; };
+		AF293CB6B16D476D88180A5B /* Enemy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enemy.swift; sourceTree = "<group>"; };
+		B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualJoystick.swift; sourceTree = "<group>"; };
+		55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteStore.swift; sourceTree = "<group>"; };
+		738E987A991F435DBE514A2B /* QQXLRetro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QQXLRetro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF47D9BE891845219D482B29 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4AE3BDA416845CCA6B67F85 /* a0_20.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_20.png; sourceTree = "<group>"; };
+		5AF7D785345346188B2F2619 /* a0_21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_21.png; sourceTree = "<group>"; };
+		10D6BC7E729C4B3081D8A8AF /* a0_22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_22.png; sourceTree = "<group>"; };
+		70D04A243E4C483F9ECA33AD /* a0_23.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_23.png; sourceTree = "<group>"; };
+		7040C5EF28ED4FA89F2C770E /* a0_24.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_24.png; sourceTree = "<group>"; };
+		C8BC94BEC67640DBA846CDB0 /* a0_25.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_25.png; sourceTree = "<group>"; };
+		7FC3064A9CB244D9927FD3E8 /* a0_26.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_26.png; sourceTree = "<group>"; };
+		12AFA87DCAA54D24B35DE675 /* a0_27.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = a0_27.png; sourceTree = "<group>"; };
+		E97371578E114DD69D410D98 /* he0_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_0.png; sourceTree = "<group>"; };
+		4597CBC19BBF446DB36C464C /* he0_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_1.png; sourceTree = "<group>"; };
+		3541B094488446F39BF18FED /* he0_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_2.png; sourceTree = "<group>"; };
+		021C153F8A3548CF82D414C9 /* he0_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_3.png; sourceTree = "<group>"; };
+		1C8F4AABAA584BC59E6AD932 /* he0_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_4.png; sourceTree = "<group>"; };
+		C61986499B664E189052CEFA /* he0_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = he0_5.png; sourceTree = "<group>"; };
+		0BFA0DE5FA1743BDB494162E /* ht_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_0.png; sourceTree = "<group>"; };
+		864B052C9AC5447C90D38C75 /* ht_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_1.png; sourceTree = "<group>"; };
+		6C162C2BA8BA447AA456C358 /* ht_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_2.png; sourceTree = "<group>"; };
+		ED2C8BFDA3354D10A1E8F257 /* ht_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_3.png; sourceTree = "<group>"; };
+		E77454537F8A40CBADB105BE /* ht_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_4.png; sourceTree = "<group>"; };
+		4B6F37A88F5247B7804B1ABD /* ht_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ht_5.png; sourceTree = "<group>"; };
+		2E6E36DCE0154D19BAEE858E /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon.png; sourceTree = "<group>"; };
+		C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_0.png; sourceTree = "<group>"; };
+		364C984BF7B940449E70B258 /* pt_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_1.png; sourceTree = "<group>"; };
+		E039BD2DEFA64233B321F20A /* pt_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_2.png; sourceTree = "<group>"; };
+		ACA310F95FA740CFB55F5553 /* pt_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_3.png; sourceTree = "<group>"; };
+		5444957A9CB3449CA6EE43CB /* pt_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_4.png; sourceTree = "<group>"; };
+		E64F82F2BA6E4154AD95E78A /* pt_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_5.png; sourceTree = "<group>"; };
+		D2BA4DC894A345F29BD250D8 /* pt_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_6.png; sourceTree = "<group>"; };
+		9C0651AC61064A6997F310FB /* pt_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pt_7.png; sourceTree = "<group>"; };
+		0C145DD54F23432E9403576B /* wg_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_0.png; sourceTree = "<group>"; };
+		31CD9259F54F4F4B948C77E6 /* wg_10.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_10.png; sourceTree = "<group>"; };
+		6431DC0ED1B34C5A975E1C37 /* wg_11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_11.png; sourceTree = "<group>"; };
+		1CF8EFB5CC4341439ACCFE37 /* wg_12.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_12.png; sourceTree = "<group>"; };
+		DFFD433C54634A8B9DC81068 /* wg_13.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_13.png; sourceTree = "<group>"; };
+		65D08F44978746E781949242 /* wg_14.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_14.png; sourceTree = "<group>"; };
+		15338ACF5E504464B215E4B0 /* wg_15.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_15.png; sourceTree = "<group>"; };
+		575D101B9A3A41FA8BF64412 /* wg_16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wg_16.png; sourceTree = "<group>"; };
+		236CEDB497B7473EA493D041 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C5AA98D382D141F1A2A08473 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6AF9432D66CC4EA7A3FC5428 = {
+			isa = PBXGroup;
+			children = (
+				AF98D54EA35B4E5FB02B601F /* QQXLRetro */,
+				A51EBF19749245DFBF0441A4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A51EBF19749245DFBF0441A4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				738E987A991F435DBE514A2B /* QQXLRetro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF98D54EA35B4E5FB02B601F /* QQXLRetro */ = {
+			isa = PBXGroup;
+			children = (
+				EF47D9BE891845219D482B29 /* Info.plist */,
+				0071397A2E5347EF9CA78C1B /* AppDelegate.swift */,
+				E2BC4F8D8F9D46F595A76956 /* GameViewController.swift */,
+				5123C9E7C40E4B85B1B1B10A /* GameScene.swift */,
+				5728DAFF0CB84D4F935161FE /* Hero.swift */,
+				AF293CB6B16D476D88180A5B /* Enemy.swift */,
+				B56B6DE6D2DA469ABE9589AB /* VirtualJoystick.swift */,
+				55F888E6C5FC4F5F9E7FCA41 /* SpriteStore.swift */,
+				2413D7D2F6674F6D912CF7E0 /* Resources */,
+				236CEDB497B7473EA493D041 /* Assets.xcassets */,
+			);
+			path = QQXLRetro;
+			sourceTree = "<group>";
+		};
+		2413D7D2F6674F6D912CF7E0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4AE3BDA416845CCA6B67F85 /* a0_20.png */,
+				5AF7D785345346188B2F2619 /* a0_21.png */,
+				10D6BC7E729C4B3081D8A8AF /* a0_22.png */,
+				70D04A243E4C483F9ECA33AD /* a0_23.png */,
+				7040C5EF28ED4FA89F2C770E /* a0_24.png */,
+				C8BC94BEC67640DBA846CDB0 /* a0_25.png */,
+				7FC3064A9CB244D9927FD3E8 /* a0_26.png */,
+				12AFA87DCAA54D24B35DE675 /* a0_27.png */,
+				E97371578E114DD69D410D98 /* he0_0.png */,
+				4597CBC19BBF446DB36C464C /* he0_1.png */,
+				3541B094488446F39BF18FED /* he0_2.png */,
+				021C153F8A3548CF82D414C9 /* he0_3.png */,
+				1C8F4AABAA584BC59E6AD932 /* he0_4.png */,
+				C61986499B664E189052CEFA /* he0_5.png */,
+				0BFA0DE5FA1743BDB494162E /* ht_0.png */,
+				864B052C9AC5447C90D38C75 /* ht_1.png */,
+				6C162C2BA8BA447AA456C358 /* ht_2.png */,
+				ED2C8BFDA3354D10A1E8F257 /* ht_3.png */,
+				E77454537F8A40CBADB105BE /* ht_4.png */,
+				4B6F37A88F5247B7804B1ABD /* ht_5.png */,
+				2E6E36DCE0154D19BAEE858E /* icon.png */,
+				C0C80CFCBD5E4C2AA7664AFE /* pt_0.png */,
+				364C984BF7B940449E70B258 /* pt_1.png */,
+				E039BD2DEFA64233B321F20A /* pt_2.png */,
+				ACA310F95FA740CFB55F5553 /* pt_3.png */,
+				5444957A9CB3449CA6EE43CB /* pt_4.png */,
+				E64F82F2BA6E4154AD95E78A /* pt_5.png */,
+				D2BA4DC894A345F29BD250D8 /* pt_6.png */,
+				9C0651AC61064A6997F310FB /* pt_7.png */,
+				0C145DD54F23432E9403576B /* wg_0.png */,
+				31CD9259F54F4F4B948C77E6 /* wg_10.png */,
+				6431DC0ED1B34C5A975E1C37 /* wg_11.png */,
+				1CF8EFB5CC4341439ACCFE37 /* wg_12.png */,
+				DFFD433C54634A8B9DC81068 /* wg_13.png */,
+				65D08F44978746E781949242 /* wg_14.png */,
+				15338ACF5E504464B215E4B0 /* wg_15.png */,
+				575D101B9A3A41FA8BF64412 /* wg_16.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9361BC70D76645FAA5A7C9A6 /* QQXLRetro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0EF977615D64EC79103C91F /* Build configuration list for PBXNativeTarget "QQXLRetro" */;
+			buildPhases = (
+				E77B1F50530E4335AE226F9F /* Sources */,
+				C5AA98D382D141F1A2A08473 /* Frameworks */,
+				EE85EC7CB475458185BFC712 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QQXLRetro;
+			productName = QQXLRetro;
+			productReference = 738E987A991F435DBE514A2B /* QQXLRetro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		303A71774ECE490F85694077 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					9361BC70D76645FAA5A7C9A6 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1CEDEE66946F4ECE9F1E616D /* Build configuration list for PBXProject "QQXLRetro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6AF9432D66CC4EA7A3FC5428;
+			productRefGroup = A51EBF19749245DFBF0441A4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9361BC70D76645FAA5A7C9A6 /* QQXLRetro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE85EC7CB475458185BFC712 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8BD06BB81884BA98C782331 /* a0_20.png in Resources */,
+				4C20470429494B2E9D1B92BF /* a0_21.png in Resources */,
+				48DCCEE8CD97482090EBF125 /* a0_22.png in Resources */,
+				BCE1E8F28FB24C0A89293897 /* a0_23.png in Resources */,
+				45DEC7C6E73745B59FFD58F3 /* a0_24.png in Resources */,
+				350DD9339C8F45259FE22F1E /* a0_25.png in Resources */,
+				B5A637E864A84CABAD03FBDA /* a0_26.png in Resources */,
+				FEB69BBDED0D4341BD9C686C /* a0_27.png in Resources */,
+				E0CD57FB6EEF4BD983400693 /* he0_0.png in Resources */,
+				B114DA0AEF9046478B3F2FE6 /* he0_1.png in Resources */,
+				8608BE013B5D4C2385CE028E /* he0_2.png in Resources */,
+				37B95F741EB142439B5A40AA /* he0_3.png in Resources */,
+				0C9390931C12469187A6AD8B /* he0_4.png in Resources */,
+				BBF607346E5A497E9E4E74EF /* he0_5.png in Resources */,
+				4067F887CF244758A672FA15 /* ht_0.png in Resources */,
+				77D676E0B4DD44B0B6111B84 /* ht_1.png in Resources */,
+				0B6A2B066821464589D87B4F /* ht_2.png in Resources */,
+				87DBF1FB7AC5403AB2571ACA /* ht_3.png in Resources */,
+				7F81A86B55BC4324A1F41722 /* ht_4.png in Resources */,
+				D338855D51D144959D5BE34E /* ht_5.png in Resources */,
+				D5C0C67B267B43358FDB2F4A /* icon.png in Resources */,
+				CABEE01EBC7C4BE18862E61E /* pt_0.png in Resources */,
+				847722A089CD458CA5E5DADE /* pt_1.png in Resources */,
+				BA96416275DD4B78ACDF1D5D /* pt_2.png in Resources */,
+				33B8157D89E8447A827A9BA7 /* pt_3.png in Resources */,
+				038DAADFD14A47E98B1BB0FF /* pt_4.png in Resources */,
+				BA2C7622846B430AB41920C8 /* pt_5.png in Resources */,
+				C4F323B193DA4CF4957CDC74 /* pt_6.png in Resources */,
+				ECB4D332CB97491CBE2801C1 /* pt_7.png in Resources */,
+				13A5E296142441C9916D2DED /* wg_0.png in Resources */,
+				FFBFD96F7C65438E835E3685 /* wg_10.png in Resources */,
+				578382921C2A430A85FD790A /* wg_11.png in Resources */,
+				4353724AA2AD48A1BE2900C0 /* wg_12.png in Resources */,
+				74D2ECC364574C5E885B7763 /* wg_13.png in Resources */,
+				0DC7F1BDD77F4199A318008C /* wg_14.png in Resources */,
+				E09D3F3302B444E592A3DB33 /* wg_15.png in Resources */,
+				A1AE1557E3FB48C08956D401 /* wg_16.png in Resources */,
+				0913AAFCE278405E82FA0A26 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E77B1F50530E4335AE226F9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC5598C7AF5B403CACA9FD6E /* AppDelegate.swift in Sources */,
+				B43AB4715A1D41D987F3471F /* GameViewController.swift in Sources */,
+				5D8EFF919E7A498F9B62813A /* GameScene.swift in Sources */,
+				2C3EBD143B7C47248D15DA53 /* Hero.swift in Sources */,
+				0D822497F8F14A4583E2B60E /* Enemy.swift in Sources */,
+				F3EEE0983A30443BA51FBEE9 /* VirtualJoystick.swift in Sources */,
+				220A0CD60BA740D3AF779B8F /* SpriteStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		33C361311C5740E6A8BB6EA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1,2;
+			};
+			name = Debug;
+		};
+		448DDEA57C2D493EA69E0478 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1,2;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		533D641B3A9E40FE8FCF2795 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QQXLRetro/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.retro.qqxl.single;
+				PRODUCT_NAME = $(TARGET_NAME);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1,2;
+			};
+			name = Debug;
+		};
+		25FCED50FFEF4F189E9FB815 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QQXLRetro/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.retro.qqxl.single;
+				PRODUCT_NAME = $(TARGET_NAME);
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1,2;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CEDEE66946F4ECE9F1E616D /* Build configuration list for PBXProject "QQXLRetro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33C361311C5740E6A8BB6EA9 /* Debug */,
+				448DDEA57C2D493EA69E0478 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0EF977615D64EC79103C91F /* Build configuration list for PBXNativeTarget "QQXLRetro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				533D641B3A9E40FE8FCF2795 /* Debug */,
+				25FCED50FFEF4F189E9FB815 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 303A71774ECE490F85694077 /* Project object */;
+}
