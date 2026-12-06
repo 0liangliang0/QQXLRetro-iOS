@@ -17,7 +17,7 @@ final class VirtualJoystick: SKNode {
         base.lineWidth = 3
         addChild(base)
 
-        knob.fillColor = SKColor(red: 0.31, green: 0.55, blue: 1.0, alpha: 0.9)
+        knob.fillColor = SKColor(red: 0.31, green: 0.55, blue: 1.0, alpha: 0.9, alpha: 1)
         knob.strokeColor = .white
         knob.lineWidth = 2
         addChild(knob)
