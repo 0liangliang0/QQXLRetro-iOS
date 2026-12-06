@@ -1,6 +1,7 @@
 import SpriteKit
+import UIKit
 
-/// 游戏主场景 v3 —— 完整离线单机 RPG
+/// 游戏主场景 v4 —— 画质增强版 —— 完整离线单机 RPG
 /// 三职业 / 等级 / 装备 / 八地图 / BOSS / 宠物战斗 / NPC / 任务 / 商城 / PK / 存档 / 音效
 final class GameScene: SKScene {
 
@@ -87,24 +88,137 @@ final class GameScene: SKScene {
         addChild(bgLayer)
 
         let sky = currentScene.sky
-        let bg = SKSpriteNode(color: SKColor(red: sky.0, green: sky.1, blue: sky.2, alpha: 1), size: size)
-        bg.position = CGPoint(x: W/2, y: H/2)
-        bgLayer.addChild(bg)
+        let clamp: (CGFloat) -> CGFloat = { max(0, min(1, $0)) }
 
-        let decoName = currentScene.decoration
-        for _ in 0..<30 {
-            let node = SKSpriteNode(texture: SpriteStore.shared.texture(decoName))
-            node.size = CGSize(width: 50, height: 26)
-            node.alpha = 0.10
-            node.position = CGPoint(x: CGFloat.random(in: 30...(W-30)),
-                                    y: CGFloat.random(in: 200...(H-280)))
+        // 1) 渐变天空（深顶 → 中段 → 亮底）
+        let topColor = SKColor(red: clamp(sky.0 * 0.4), green: clamp(sky.1 * 0.42), blue: clamp(sky.2 * 0.55), alpha: 1)
+        let midColor = SKColor(red: clamp(sky.0 * 1.15), green: clamp(sky.1 * 1.15), blue: clamp(sky.2 * 1.25), alpha: 1)
+        let bottomColor = SKColor(red: clamp(sky.0 * 1.9 + 0.06), green: clamp(sky.1 * 1.7 + 0.05), blue: clamp(sky.2 * 1.5 + 0.1), alpha: 1)
+        let skyNode = SKSpriteNode(texture: verticalGradient(top: topColor, middle: midColor, bottom: bottomColor))
+        skyNode.size = size
+        skyNode.position = CGPoint(x: W/2, y: H/2)
+        skyNode.zPosition = -1
+        bgLayer.addChild(skyNode)
+
+        // 2) 日/月光晕 + 光核
+        let orbY = H - 300
+        let orbX = W - 170
+        let halo = SKShapeNode(circleOfRadius: 80)
+        halo.fillColor = SKColor(red: 1, green: 0.95, blue: 0.78, alpha: 0.16)
+        halo.strokeColor = SKColor(red: 1, green: 0.95, blue: 0.82, alpha: 0.35)
+        halo.lineWidth = 3
+        halo.position = CGPoint(x: orbX, y: orbY); halo.zPosition = 0
+        bgLayer.addChild(halo)
+        let orb = SKShapeNode(circleOfRadius: 48)
+        orb.fillColor = SKColor(red: 1, green: 0.97, blue: 0.88, alpha: 0.5)
+        orb.strokeColor = .clear
+        orb.position = CGPoint(x: orbX, y: orbY); orb.zPosition = 0
+        bgLayer.addChild(orb)
+
+        // 3) 飘动的云层
+        for _ in 0..<6 {
+            let cw = CGFloat.random(in: 150...300)
+            let ch = CGFloat.random(in: 24...46)
+            let cloud = SKShapeNode(rectOf: CGSize(width: cw, height: ch), cornerRadius: ch/2)
+            cloud.fillColor = SKColor(white: 1, alpha: CGFloat.random(in: 0.05...0.13))
+            cloud.strokeColor = .clear
+            cloud.position = CGPoint(x: CGFloat.random(in: 0...W), y: CGFloat.random(in: 540...(H-240)))
+            cloud.zPosition = 1
+            bgLayer.addChild(cloud)
+            let dx = CGFloat.random(in: 40...90)
+            let dur = TimeInterval.random(in: 18...36)
+            cloud.run(.repeatForever(.sequence([
+                .moveBy(x: dx, y: 0, duration: dur),
+                .moveBy(x: -dx, y: 0, duration: dur)
+            ])))
+        }
+
+        // 4) 远近两层山峦剪影
+        let farMountain = makeMountain(
+            color: SKColor(red: clamp(sky.0 * 0.5), green: clamp(sky.1 * 0.5), blue: clamp(sky.2 * 0.6), alpha: 0.9),
+            width: W, height: 300, seed: 3)
+        farMountain.position = CGPoint(x: 0, y: 205); farMountain.zPosition = 2
+        bgLayer.addChild(farMountain)
+        let nearMountain = makeMountain(
+            color: SKColor(red: clamp(sky.0 * 0.3), green: clamp(sky.1 * 0.32), blue: clamp(sky.2 * 0.38), alpha: 1),
+            width: W, height: 215, seed: 7)
+        nearMountain.position = CGPoint(x: 0, y: 145); nearMountain.zPosition = 3
+        bgLayer.addChild(nearMountain)
+
+        // 5) 地面 + 地平线光带
+        let ground = SKSpriteNode(
+            color: SKColor(red: clamp(sky.0 * 0.26), green: clamp(sky.1 * 0.3), blue: clamp(sky.2 * 0.3), alpha: 1),
+            size: CGSize(width: W, height: 210))
+        ground.position = CGPoint(x: W/2, y: 105); ground.zPosition = 4
+        bgLayer.addChild(ground)
+        let horizon = SKSpriteNode(
+            color: SKColor(red: clamp(sky.0 * 2 + 0.2), green: clamp(sky.1 * 2 + 0.2), blue: clamp(sky.2 * 2 + 0.2), alpha: 0.5),
+            size: CGSize(width: W, height: 4))
+        horizon.position = CGPoint(x: W/2, y: 210); horizon.zPosition = 5
+        bgLayer.addChild(horizon)
+
+        // 6) 场景装饰碎片（提高透明度与尺寸，分层散布）
+        for _ in 0..<46 {
+            let node = SKSpriteNode(texture: SpriteStore.shared.texture(currentScene.decoration))
+            let s = CGFloat.random(in: 28...78)
+            node.size = CGSize(width: s, height: s * 0.6)
+            node.alpha = CGFloat.random(in: 0.16...0.38)
+            node.position = CGPoint(x: CGFloat.random(in: 20...(W-20)),
+                                    y: CGFloat.random(in: 235...(H-300)))
+            node.zPosition = 6
             bgLayer.addChild(node)
         }
 
-        // 地面装饰带
-        let ground = SKSpriteNode(color: SKColor(white: 0, alpha: 0.18), size: CGSize(width: W, height: 120))
-        ground.position = CGPoint(x: W/2, y: 100)
-        bgLayer.addChild(ground)
+        // 7) 萤火 / 星光闪烁点
+        for _ in 0..<18 {
+            let dot = SKShapeNode(circleOfRadius: CGFloat.random(in: 1.5...3.5))
+            dot.fillColor = SKColor(red: 1, green: 0.95, blue: 0.72, alpha: 0.9)
+            dot.strokeColor = .clear
+            dot.position = CGPoint(x: CGFloat.random(in: 20...(W-20)),
+                                   y: CGFloat.random(in: 220...(H-220)))
+            dot.zPosition = 7
+            dot.alpha = 0.1
+            bgLayer.addChild(dot)
+            dot.run(.repeatForever(.sequence([
+                .fadeAlpha(to: 0.85, duration: TimeInterval.random(in: 0.6...1.6)),
+                .fadeAlpha(to: 0.1, duration: TimeInterval.random(in: 0.6...1.6))
+            ])))
+        }
+    }
+
+    /// 生成三段竖直渐变纹理
+    private func verticalGradient(top: SKColor, middle: SKColor, bottom: SKColor) -> SKTexture {
+        let s = CGSize(width: 8, height: 512)
+        let renderer = UIGraphicsImageRenderer(size: s)
+        let img = renderer.image { ctx in
+            let colors = [top.cgColor, middle.cgColor, bottom.cgColor] as CFArray
+            let locs: [CGFloat] = [0, 0.55, 1]
+            let space = CGColorSpaceCreateDeviceRGB()
+            if let g = CGGradient(colorsSpace: space, colors: colors, locations: locs) {
+                ctx.cgContext.drawLinearGradient(g, start: CGPoint(x: 0, y: 0),
+                                                 end: CGPoint(x: 0, y: s.height), options: [])
+            }
+        }
+        return SKTexture(image: img)
+    }
+
+    /// 生成连绵山峰剪影路径
+    private func makeMountain(color: SKColor, width: CGFloat, height: CGFloat, seed: Int) -> SKShapeNode {
+        let path = CGMutablePath()
+        path.move(to: CGPoint(x: 0, y: 0))
+        let peaks = 7
+        let step = width / CGFloat(peaks)
+        for i in 0...peaks {
+            let x = step * CGFloat(i)
+            let h = height * (0.45 + 0.55 * CGFloat((seed * 7 + i * 13) % 11) / 11.0)
+            path.addLine(to: CGPoint(x: x, y: h))
+        }
+        path.addLine(to: CGPoint(x: width, y: 0))
+        path.closeSubpath()
+        let node = SKShapeNode(path: path)
+        node.fillColor = color
+        node.strokeColor = .clear
+        return node
     }
 
     private func buildHero() {
@@ -247,10 +361,12 @@ final class GameScene: SKScene {
     }
 
     private func buildSkillButtons() {
-        skill1Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9),
-                                    text: "技1", position: CGPoint(x: W - 210, y: 140), name: "skill1")
-        skill2Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9),
-                                    text: "技2", position: CGPoint(x: W - 95, y: 250), name: "skill2")
+        let s1Name = save.profession.skill1Name
+        let s2Name = save.profession.skill2Name
+        skill1Btn = makeRoundButton(radius: 48, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9),
+                                    text: s1Name, position: CGPoint(x: W - 220, y: 140), name: "skill1")
+        skill2Btn = makeRoundButton(radius: 48, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9),
+                                    text: s2Name, position: CGPoint(x: W - 100, y: 260), name: "skill2")
         skill1CDLabel = SKLabelNode(text: "")
         skill1CDLabel.fontSize = 14; skill1CDLabel.fontColor = .white
         skill1CDLabel.position = CGPoint(x: 0, y: -56); skill1Btn.addChild(skill1CDLabel)
@@ -282,7 +398,9 @@ final class GameScene: SKScene {
         btn.zPosition = 100
         let label = SKLabelNode(text: text)
         label.fontName = "PingFangSC-Bold"
-        label.fontSize = radius > 40 ? 20 : 15
+        // 字号随文字长度自适应，保证 4 字技能名也能放进圆内
+        let charCount = CGFloat(text.count)
+        label.fontSize = min(radius > 40 ? 20 : 15, (radius * 1.7) / max(1, charCount))
         label.fontColor = .white
         label.verticalAlignmentMode = .center
         addChild(btn)
@@ -433,6 +551,8 @@ final class GameScene: SKScene {
         let goldGain = enemy.tier == .boss ? 120 : (enemy.tier == .elite ? 35 : 12)
         save.gold += goldGain
         SoundManager.shared.playKill()
+        spawnDamageText("+\(goldGain) 金", at: CGPoint(x: enemy.position.x, y: enemy.position.y + 30),
+                        color: SKColor(red: 1, green: 0.85, blue: 0.3, alpha: 1), size: 16)
         spawnDeathEffect(at: enemy.position)
 
         if enemy.tier == .boss { bossAlive = false; clearBossBar() }
@@ -480,6 +600,8 @@ final class GameScene: SKScene {
         for enemy in enemies {
             let d = hypot(hero.position.x - enemy.position.x, hero.position.y - enemy.position.y)
             guard d < range else { continue }
+            spawnDamageText("-\(damage)", at: CGPoint(x: enemy.position.x, y: enemy.position.y + 50),
+                            color: kind == 2 ? SKColor(red: 1, green: 0.55, blue: 0.25, alpha: 1) : SKColor(red: 1, green: 1, blue: 0.85, alpha: 1), size: 20)
             if enemy.hit(damage: damage) { toRemove.append(enemy) }
         }
         for e in toRemove { handleEnemyKilled(e, byPet: false) }
@@ -496,6 +618,24 @@ final class GameScene: SKScene {
         let ratio = CGFloat(boss.hp)/CGFloat(boss.maxHp)
         bar.xScale = max(0.01, ratio)
         bar.position.x = W/2 - 390*(1-ratio)/2
+    }
+
+    /// 飘字：伤害 / 金币 / 提示，向上飘并淡出
+    private func spawnDamageText(_ text: String, at point: CGPoint, color: SKColor, size: CGFloat) {
+        let label = SKLabelNode(text: text)
+        label.fontName = "PingFangSC-Bold"
+        label.fontSize = size
+        label.fontColor = color
+        label.position = point
+        label.zPosition = 80
+        // 描边增强可读性
+        label.strokeColor = SKColor(white: 0, alpha: 0.85)
+        label.lineWidth = 3
+        addChild(label)
+        let rise = SKAction.moveBy(x: CGFloat.random(in: -12...12), y: 55, duration: 0.8)
+        let fade = SKAction.fadeAlpha(to: 0, duration: 0.8)
+        label.run(.group([rise, fade]))
+        label.run(.sequence([.wait(forDuration: 0.85), .removeFromParent()]))
     }
 
     private func spawnDeathEffect(at point: CGPoint) {
@@ -580,7 +720,8 @@ final class GameScene: SKScene {
             n == "resume" || n == "sound" || n == "close" ||
             n.hasPrefix("prof_") || n.hasPrefix("weapon_") || n.hasPrefix("map_") ||
             n.hasPrefix("petsel_") || n.hasPrefix("quest_") || n.hasPrefix("shop_") ||
-            n.hasPrefix("npcact_") || n.hasPrefix("pk_") || n == "potionHP" || n == "potionMP"
+            n.hasPrefix("npcact_") || n.hasPrefix("pk_") || n == "potionHP" || n == "potionMP" ||
+            n.hasPrefix("open_")
         }
         if valid(name) { return name }
         var current: SKNode? = node
@@ -710,9 +851,31 @@ final class GameScene: SKScene {
             layer.addChild(btn)
         }
 
+        // 武器装备栏（可穿戴已拥有的武器）
+        let equipLabel = SKLabelNode(text: "— 武器装备（点击穿戴）—")
+        equipLabel.fontName = "PingFangSC-Regular"; equipLabel.fontSize = 14
+        equipLabel.fontColor = SKColor(red: 0.75, green: 0.8, blue: 0.9, alpha: 1)
+        equipLabel.position = CGPoint(x: W/2, y: H - 615)
+        layer.addChild(equipLabel)
+        let owned = weaponLibrary.filter { save.ownedWeapons.contains($0.id) }
+        for (i, w) in owned.enumerated() {
+            let equipped = save.equippedWeapon == w.id
+            let cols = 3
+            let col = i % cols
+            let row = i / cols
+            let bx = W/2 - 140 + CGFloat(col)*140
+            let by = H - 660 - CGFloat(row)*70
+            let btn = menuButton(text: (equipped ? "✔" : "") + w.name, sub: "攻+\(w.attackBonus)",
+                                 position: CGPoint(x: bx, y: by), name: "weapon_\(w.id)", width: 130)
+            btn.fillColor = equipped
+                ? SKColor(red: 0.15, green: 0.5, blue: 0.25, alpha: 0.95)
+                : SKColor(red: 0.2, green: 0.25, blue: 0.35, alpha: 0.95)
+            layer.addChild(btn)
+        }
+
         // 音效
         layer.addChild(menuButton(text: save.soundEnabled ? "音效: 开" : "音效: 关", sub: "",
-                                  position: CGPoint(x: W/2, y: H - 630), name: "sound", width: 300))
+                                  position: CGPoint(x: W/2, y: H - 880), name: "sound", width: 300))
         addCloseButton(layer)
     }
 
@@ -1110,8 +1273,24 @@ final class GameScene: SKScene {
             let raw = String(name.dropFirst(5))
             if let prof = Profession(rawValue: raw) {
                 hero.changeProfession(prof)
+                if let l1 = skill1Btn.children.first(where: { $0 is SKLabelNode }) as? SKLabelNode { l1.text = prof.skill1Name }
+                if let l2 = skill2Btn.children.first(where: { $0 is SKLabelNode }) as? SKLabelNode { l2.text = prof.skill2Name }
                 saveProgress()
                 showToast("已切换职业：\(prof.rawValue)")
+                refreshPanel()
+            }
+            return
+        }
+        // 武器穿戴
+        if name.hasPrefix("weapon_") {
+            let wid = String(name.dropFirst(7))
+            if save.ownedWeapons.contains(wid) {
+                save.equippedWeapon = wid
+                saveProgress()
+                updateHUD()
+                SoundManager.shared.playCoin()
+                let wname = weaponLibrary.first { $0.id == wid }?.name ?? "武器"
+                showToast("已装备：\(wname)")
                 refreshPanel()
             }
             return
