@@ -628,9 +628,6 @@ final class GameScene: SKScene {
         label.fontColor = color
         label.position = point
         label.zPosition = 80
-        // 描边增强可读性
-        label.strokeColor = SKColor(white: 0, alpha: 0.85)
-        label.lineWidth = 3
         addChild(label)
         let rise = SKAction.moveBy(x: CGFloat.random(in: -12...12), y: 55, duration: 0.8)
         let fade = SKAction.fadeAlpha(to: 0, duration: 0.8)
