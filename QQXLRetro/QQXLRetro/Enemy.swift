@@ -46,7 +46,7 @@ final class Enemy: SKSpriteNode {
         let chosen = tier == .boss ? boss : all.randomElement() ?? all[0]
         let first = chosen.first ?? SKTexture(imageNamed: "he0_0")
 
-        super.init(texture: first, color: .clear, size: CGSize(width: 80, height: 80))
+        super.init(texture: first, color: .clear, size: CGSize(width: 96, height: 96))
         self.frames = chosen
         self.position = position
         zPosition = 15
