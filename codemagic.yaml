@@ -1,0 +1,44 @@
+# Codemagic 构建配置 —— QQXLRetro 未签名 IPA
+# 放在仓库根目录。注册 Codemagic（https://codemagic.io）并关联本仓库后，
+# 它会自动检测此文件。未签名 IPA 不需要 Apple Developer 账号或签名证书，
+# 构建后用 Sideloadly 等工具自签即可安装到手机。
+# 免费额度：公开仓库 200 分钟/月、私有仓库 500 分钟/月，构建一次仅需数分钟。
+
+workflows:
+  ios-unsigned-ipa:
+    name: QQXLRetro 未签名 IPA
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: 查看 Xcode 版本
+        script: xcodebuild -version
+      - name: 列出 Schemes
+        script: cd QQXLRetro && xcodebuild -list -project QQXLRetro.xcodeproj
+      - name: 编译未签名 App
+        script: |
+          cd QQXLRetro
+          set -o pipefail
+          xcodebuild -project QQXLRetro.xcodeproj \
+            -scheme QQXLRetro \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            clean build 2>&1 | tee build.log
+      - name: 打包 IPA
+        script: |
+          cd QQXLRetro
+          mkdir -p build/Payload
+          cp -R build/Release-iphoneos/QQXLRetro.app build/Payload/
+          cd build
+          zip -qry QQXLRetro_unsigned.ipa Payload
+          echo "IPA 已生成:"
+          ls -lh QQXLRetro_unsigned.ipa
+    artifacts:
+      - QQXLRetro/build/QQXLRetro_unsigned.ipa
+      - QQXLRetro/build.log
