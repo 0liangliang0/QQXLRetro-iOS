@@ -31,7 +31,7 @@ final class Enemy: SKSpriteNode {
     var hp: Int
     let maxHp: Int
     private var frames: [SKTexture] = []
-    private var speed: CGFloat
+    private var moveSpeed: CGFloat
     private var hpBarFill: SKShapeNode?
 
     init(tier: EnemyTier, position: CGPoint, level: Int) {
@@ -39,7 +39,7 @@ final class Enemy: SKSpriteNode {
         let baseHP = 30 + level * 8
         self.maxHp = baseHP * tier.hpMultiplier
         self.hp = maxHp
-        self.speed = tier.speed
+        self.moveSpeed = tier.speed
 
         let all = SpriteStore.shared.monsterFrames()
         let boss = SpriteStore.shared.bossFrames()
@@ -77,8 +77,8 @@ final class Enemy: SKSpriteNode {
         let dy = hero.position.y - position.y
         let dist = hypot(dx, dy)
         guard dist > 1 else { return }
-        position.x += (dx / dist) * speed * CGFloat(dt)
-        position.y += (dy / dist) * speed * CGFloat(dt)
+        position.x += (dx / dist) * moveSpeed * CGFloat(dt)
+        position.y += (dy / dist) * moveSpeed * CGFloat(dt)
     }
 
     /// 受击，返回是否死亡
