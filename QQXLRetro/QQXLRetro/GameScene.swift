@@ -247,9 +247,9 @@ final class GameScene: SKScene {
     }
 
     private func buildSkillButtons() {
-        skill1Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9, alpha: 1),
+        skill1Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9),
                                     text: "技1", position: CGPoint(x: W - 210, y: 140), name: "skill1")
-        skill2Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9, alpha: 1),
+        skill2Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9),
                                     text: "技2", position: CGPoint(x: W - 95, y: 250), name: "skill2")
         skill1CDLabel = SKLabelNode(text: "")
         skill1CDLabel.fontSize = 14; skill1CDLabel.fontColor = .white
@@ -264,11 +264,11 @@ final class GameScene: SKScene {
                                    text: "II", position: CGPoint(x: W - 46, y: H - 150), name: "pause")
         mapBtn = makeRoundButton(radius: 26, color: SKColor(white: 0.2, alpha: 0.8),
                                  text: "图", position: CGPoint(x: W - 110, y: H - 150), name: "map")
-        questBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.35, green: 0.6, blue: 0.3, alpha: 0.9, alpha: 1),
+        questBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.35, green: 0.6, blue: 0.3, alpha: 0.9),
                                    text: "任", position: CGPoint(x: W - 174, y: H - 150), name: "quest")
-        petBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.6, green: 0.35, blue: 0.7, alpha: 0.9, alpha: 1),
+        petBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.6, green: 0.35, blue: 0.7, alpha: 0.9),
                                  text: "宠", position: CGPoint(x: W - 238, y: H - 150), name: "pet")
-        potionBtn = makeRoundButton(radius: 30, color: SKColor(red: 0.2, green: 0.7, blue: 0.5, alpha: 0.9, alpha: 1),
+        potionBtn = makeRoundButton(radius: 30, color: SKColor(red: 0.2, green: 0.7, blue: 0.5, alpha: 0.9),
                                     text: "药", position: CGPoint(x: W - 105, y: 360), name: "potion")
     }
 
@@ -662,7 +662,7 @@ final class GameScene: SKScene {
 
     private func menuButton(text: String, sub: String, position: CGPoint, name: String, width: CGFloat = 380) -> SKShapeNode {
         let btn = SKShapeNode(rectOf: CGSize(width: width, height: 56), cornerRadius: 10)
-        btn.fillColor = SKColor(red: 0.2, green: 0.25, blue: 0.35, alpha: 0.95, alpha: 1)
+        btn.fillColor = SKColor(red: 0.2, green: 0.25, blue: 0.35, alpha: 0.95)
         btn.strokeColor = SKColor(red: 0.5, green: 0.65, blue: 0.9, alpha: 1)
         btn.lineWidth = 2
         btn.position = position
