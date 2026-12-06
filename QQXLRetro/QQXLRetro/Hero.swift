@@ -30,7 +30,7 @@ final class Hero: SKSpriteNode {
 
         let frames = SpriteStore.shared.frames(save.profession.frames)
         let first = frames.first ?? SKTexture(imageNamed: "he0_24")
-        super.init(texture: first, color: .clear, size: CGSize(width: 130, height: 90))
+        super.init(texture: first, color: .clear, size: CGSize(width: 150, height: 104))
         self.walkFrames = frames
         zPosition = 20
 
