@@ -16,7 +16,7 @@ final class GameScene: SKScene {
     private var bossTimer: TimeInterval = 0
     private var mpRegenTimer: TimeInterval = 0
     private var currentScene: MapScene = .liai
-    private var isPaused = false
+    private var gamePaused = false
     private var bossAlive = false
 
     // PK 状态
@@ -61,7 +61,7 @@ final class GameScene: SKScene {
         save = SaveManager.shared.load()
         SoundManager.shared.setEnabled(save.soundEnabled)
         if let last = MapScene(rawValue: save.lastScene) { currentScene = last }
-        backgroundColor = SKColor(red: 0.08, green: 0.12, blue: 0.16)
+        backgroundColor = SKColor(red: 0.08, green: 0.12, blue: 0.16, alpha: 1)
         buildMapBackground()
         buildHero()
         buildBattlePet()
@@ -87,7 +87,7 @@ final class GameScene: SKScene {
         addChild(bgLayer)
 
         let sky = currentScene.sky
-        let bg = SKSpriteNode(color: SKColor(red: sky.0, green: sky.1, blue: sky.2), size: size)
+        let bg = SKSpriteNode(color: SKColor(red: sky.0, green: sky.1, blue: sky.2, alpha: 1), size: size)
         bg.position = CGPoint(x: W/2, y: H/2)
         bgLayer.addChild(bg)
 
@@ -173,7 +173,7 @@ final class GameScene: SKScene {
             let badge = SKLabelNode(text: def.type.rawValue)
             badge.fontName = "PingFangSC-Bold"
             badge.fontSize = 13
-            badge.fontColor = SKColor(red: 1, green: 0.9, blue: 0.5)
+            badge.fontColor = SKColor(red: 1, green: 0.9, blue: 0.5, alpha: 1)
             badge.position = CGPoint(x: 0, y: 56)
             badge.zPosition = 1
             node.addChild(badge)
@@ -194,11 +194,11 @@ final class GameScene: SKScene {
         hpBar.position = CGPoint(x: 130, y: H - 42); hpBar.zPosition = 60
         addChild(hpBar)
         mpBar = SKShapeNode(rectOf: CGSize(width: 240, height: 12), cornerRadius: 6)
-        mpBar.fillColor = SKColor(red: 0.3, green: 0.6, blue: 1); mpBar.strokeColor = .clear
+        mpBar.fillColor = SKColor(red: 0.3, green: 0.6, blue: 1, alpha: 1); mpBar.strokeColor = .clear
         mpBar.position = CGPoint(x: 130, y: H - 64); mpBar.zPosition = 60
         addChild(mpBar)
         expBar = SKShapeNode(rectOf: CGSize(width: 240, height: 8), cornerRadius: 4)
-        expBar.fillColor = SKColor(red: 1, green: 0.85, blue: 0.3); expBar.strokeColor = .clear
+        expBar.fillColor = SKColor(red: 1, green: 0.85, blue: 0.3, alpha: 1); expBar.strokeColor = .clear
         expBar.position = CGPoint(x: 130, y: H - 82); expBar.zPosition = 60
         addChild(expBar)
 
@@ -210,14 +210,14 @@ final class GameScene: SKScene {
 
         sceneLabel = SKLabelNode(text: currentScene.rawValue)
         sceneLabel.fontName = "PingFangSC-Bold"; sceneLabel.fontSize = 18
-        sceneLabel.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4)
+        sceneLabel.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4, alpha: 1)
         sceneLabel.position = CGPoint(x: W - 30, y: H - 42)
         sceneLabel.horizontalAlignmentMode = .right; sceneLabel.zPosition = 62
         addChild(sceneLabel)
 
         goldLabel = SKLabelNode(text: "💰 0")
         goldLabel.fontName = "PingFangSC-Bold"; goldLabel.fontSize = 16
-        goldLabel.fontColor = SKColor(red: 1, green: 0.85, blue: 0.3)
+        goldLabel.fontColor = SKColor(red: 1, green: 0.85, blue: 0.3, alpha: 1)
         goldLabel.position = CGPoint(x: W - 30, y: H - 68)
         goldLabel.horizontalAlignmentMode = .right; goldLabel.zPosition = 62
         addChild(goldLabel)
@@ -232,13 +232,13 @@ final class GameScene: SKScene {
         // 宠物状态
         petHPLabel = SKLabelNode(text: "")
         petHPLabel.fontName = "PingFangSC-Regular"; petHPLabel.fontSize = 12
-        petHPLabel.fontColor = SKColor(red: 0.6, green: 1, blue: 0.7)
+        petHPLabel.fontColor = SKColor(red: 0.6, green: 1, blue: 0.7, alpha: 1)
         petHPLabel.position = CGPoint(x: 130, y: 250); petHPLabel.zPosition = 62
         addChild(petHPLabel)
 
         toastLabel = SKLabelNode(text: "")
         toastLabel.fontName = "PingFangSC-Bold"; toastLabel.fontSize = 18
-        toastLabel.fontColor = SKColor(red: 1, green: 0.9, blue: 0.5)
+        toastLabel.fontColor = SKColor(red: 1, green: 0.9, blue: 0.5, alpha: 1)
         toastLabel.position = CGPoint(x: W/2, y: H - 170); toastLabel.zPosition = 70
         toastLabel.alpha = 0
         addChild(toastLabel)
@@ -247,9 +247,9 @@ final class GameScene: SKScene {
     }
 
     private func buildSkillButtons() {
-        skill1Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9),
+        skill1Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 0.9, alpha: 1),
                                     text: "技1", position: CGPoint(x: W - 210, y: 140), name: "skill1")
-        skill2Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9),
+        skill2Btn = makeRoundButton(radius: 44, color: SKColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 0.9, alpha: 1),
                                     text: "技2", position: CGPoint(x: W - 95, y: 250), name: "skill2")
         skill1CDLabel = SKLabelNode(text: "")
         skill1CDLabel.fontSize = 14; skill1CDLabel.fontColor = .white
@@ -264,11 +264,11 @@ final class GameScene: SKScene {
                                    text: "II", position: CGPoint(x: W - 46, y: H - 150), name: "pause")
         mapBtn = makeRoundButton(radius: 26, color: SKColor(white: 0.2, alpha: 0.8),
                                  text: "图", position: CGPoint(x: W - 110, y: H - 150), name: "map")
-        questBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.35, green: 0.6, blue: 0.3, alpha: 0.9),
+        questBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.35, green: 0.6, blue: 0.3, alpha: 0.9, alpha: 1),
                                    text: "任", position: CGPoint(x: W - 174, y: H - 150), name: "quest")
-        petBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.6, green: 0.35, blue: 0.7, alpha: 0.9),
+        petBtn = makeRoundButton(radius: 26, color: SKColor(red: 0.6, green: 0.35, blue: 0.7, alpha: 0.9, alpha: 1),
                                  text: "宠", position: CGPoint(x: W - 238, y: H - 150), name: "pet")
-        potionBtn = makeRoundButton(radius: 30, color: SKColor(red: 0.2, green: 0.7, blue: 0.5, alpha: 0.9),
+        potionBtn = makeRoundButton(radius: 30, color: SKColor(red: 0.2, green: 0.7, blue: 0.5, alpha: 0.9, alpha: 1),
                                     text: "药", position: CGPoint(x: W - 105, y: 360), name: "potion")
     }
 
@@ -323,7 +323,7 @@ final class GameScene: SKScene {
         if lastUpdate == 0 { lastUpdate = currentTime }
         let dt = min(currentTime - lastUpdate, 0.05)
         lastUpdate = currentTime
-        if isPaused { return }
+        if gamePaused { return }
 
         hero.move(by: joystick.velocity, dt: dt, minY: 120, maxY: H - 130, width: W)
 
@@ -523,7 +523,8 @@ final class GameScene: SKScene {
             }
 
             // NPC 点击
-            if let npcName = resolveNPCHit(node), npcName.hasPrefix("npc_") {
+            let npcName = resolveNPCHit(node)
+            if npcName.hasPrefix("npc_") {
                 openNPC(id: String(npcName.dropFirst(4)))
                 continue
             }
@@ -608,14 +609,14 @@ final class GameScene: SKScene {
 
     private func openPanel(_ panel: String) {
         activePanel = panel
-        isPaused = true
+        gamePaused = true
         SoundManager.shared.playClick()
         refreshPanel()
     }
 
     private func closePanel() {
         activePanel = nil
-        isPaused = false
+        gamePaused = false
         removePanel()
         SoundManager.shared.playClick()
     }
@@ -654,15 +655,15 @@ final class GameScene: SKScene {
     private func panelTitle(_ text: String, layer: SKNode) {
         let title = SKLabelNode(text: text)
         title.fontName = "PingFangSC-Bold"; title.fontSize = 28
-        title.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4)
+        title.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4, alpha: 1)
         title.position = CGPoint(x: W/2, y: H - 120)
         layer.addChild(title)
     }
 
     private func menuButton(text: String, sub: String, position: CGPoint, name: String, width: CGFloat = 380) -> SKShapeNode {
         let btn = SKShapeNode(rectOf: CGSize(width: width, height: 56), cornerRadius: 10)
-        btn.fillColor = SKColor(red: 0.2, green: 0.25, blue: 0.35, alpha: 0.95)
-        btn.strokeColor = SKColor(red: 0.5, green: 0.65, blue: 0.9)
+        btn.fillColor = SKColor(red: 0.2, green: 0.25, blue: 0.35, alpha: 0.95, alpha: 1)
+        btn.strokeColor = SKColor(red: 0.5, green: 0.65, blue: 0.9, alpha: 1)
         btn.lineWidth = 2
         btn.position = position
         btn.name = name
@@ -902,7 +903,7 @@ final class GameScene: SKScene {
         SoundManager.shared.playClick()
         switch def.type {
         case .questGiver:
-            activePanel = "npc"; isPaused = true; refreshPanel()
+            activePanel = "npc"; gamePaused = true; refreshPanel()
         case .merchant:
             openPanel("shop")
         case .blacksmith:
@@ -919,7 +920,7 @@ final class GameScene: SKScene {
 
         let dialog = SKLabelNode(text: def.greeting)
         dialog.fontName = "PingFangSC-Regular"; dialog.fontSize = 16
-        dialog.fontColor = SKColor(red: 0.9, green: 0.9, blue: 0.8)
+        dialog.fontColor = SKColor(red: 0.9, green: 0.9, blue: 0.8, alpha: 1)
         dialog.position = CGPoint(x: W/2, y: H - 220)
         layer.addChild(dialog)
 
@@ -948,7 +949,7 @@ final class GameScene: SKScene {
 
         let reward = SKLabelNode(text: "击败对手可获得金币与经验")
         reward.fontName = "PingFangSC-Regular"; reward.fontSize = 14
-        reward.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4)
+        reward.fontColor = SKColor(red: 1, green: 0.85, blue: 0.4, alpha: 1)
         reward.position = CGPoint(x: W/2, y: H - 250)
         layer.addChild(reward)
 
@@ -987,7 +988,7 @@ final class GameScene: SKScene {
         // PK 血条
         pkHPBar?.removeFromParent()
         pkHPBar = SKShapeNode(rectOf: CGSize(width: 300, height: 12), cornerRadius: 6)
-        pkHPBar!.fillColor = SKColor(red: 0.9, green: 0.3, blue: 0.3)
+        pkHPBar!.fillColor = SKColor(red: 0.9, green: 0.3, blue: 0.3, alpha: 1)
         pkHPBar!.strokeColor = .white
         pkHPBar!.position = CGPoint(x: W/2, y: H - 210)
         pkHPBar!.zPosition = 66
