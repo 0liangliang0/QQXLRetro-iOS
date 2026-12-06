@@ -26,7 +26,7 @@ final class Pet: SKSpriteNode {
 
         let textures = SpriteStore.shared.frames(def.frames)
         self.frames = textures.isEmpty ? [SpriteStore.shared.texture("a0_0")] : textures
-        super.init(texture: self.frames.first, color: .clear, size: CGSize(width: 70, height: 70))
+        super.init(texture: self.frames.first, color: .clear, size: CGSize(width: 84, height: 84))
         self.zPosition = 19
         self.name = "battlePet"
 
